@@ -47,6 +47,16 @@ for rel in \
   "vn-contracts/templates/hop-dong-thue-nha-mat-bang.md" \
   "vn-contracts/templates/thoa-thuan-bao-mat-nda.md" \
   "vn-contracts/templates/bien-ban-nghiem-thu-thanh-ly.md" \
+  "vn-admin-templates/INDEX.md" \
+  "vn-admin-templates/cong-van-hanh-chinh.md" \
+  "vn-admin-templates/quyet-dinh-ban-hanh.md" \
+  "vn-admin-templates/to-trinh-de-xuat.md" \
+  "vn-admin-templates/thong-bao-chinh-thuc.md" \
+  "vn-admin-templates/bien-ban-cuoc-hop.md" \
+  "vn-admin-templates/giay-uy-quyen.md" \
+  "vn-admin-templates/phu-luc-hop-dong.md" \
+  "vn-admin-templates/bao-gia-thuong-mai.md" \
+  "google-m365-comms/SKILL.md" \
   "minimal-slide-presets/INDEX.md" \
   "minimal-slide-presets/apple-keynote-dark.md" \
   "minimal-slide-presets/swiss-editorial-deck.md" \
@@ -111,6 +121,7 @@ check_cmd "INFO   " libreoffice "LibreOffice CLI alias"
 check_cmd "INFO   " pandoc "Markdown <-> DOCX/PDF conversion"
 check_cmd "INFO   " pdftoppm "Slide/document visual PNG QA"
 check_cmd "INFO   " officecli "OfficeCLI native automation"
+check_cmd "INFO   " gws "Google Workspace CLI (Docs/Sheets/Slides/Gmail)"
 check_cmd "INFO   " typst "Modern PDF typesetting"
 
 if [ "$ERRORS" -gt 0 ]; then

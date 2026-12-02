@@ -1,12 +1,12 @@
 # super-office
 
-Unified Office, Vietnamese Legal & Administrative Document, Excel Financial Modeling, and Minimalist Modern Slide hub. One `/super-office` entry point covers **Word (`.docx`)**, **Excel (`.xlsx`)**, **Minimalist PowerPoint / HTML Slides (`.pptx` / `.html`)**, **PDF / OCR**, and **Vietnamese Decree 30/2020/NĐ-CP & Statutory Contracts** — without clutter, clipart, or hardcoded numbers.
+Unified Office, Vietnamese Legal & Administrative Document, Excel Financial Modeling, Google Workspace, Executive Comms/HR, and Minimalist Modern Slide hub. One `/super-office` entry point covers **Word (`.docx`)**, **Excel (`.xlsx`)**, **Minimalist PowerPoint / Slidev / HTML Slides**, **PDF / OCR**, **Google Workspace CLI**, and **Vietnamese Decree 30/2020/NĐ-CP & Statutory Contracts** — without clutter, clipart, or hardcoded numbers.
 
 ## Architecture
 
 ```text
 super-office/
-├── sources.json                          # 14 curated Office/Slide/Legal engines + 10 tracked runtimes
+├── sources.json                          # 19 curated Office/Workspace/Slide/Legal engines + 12 tracked runtimes
 ├── sources.lock.json                     # Deterministic locked commits, versions & file counts
 ├── UPSTREAM-WATCH.md                     # Auto-generated upstream status table (engines + runtime SHAs)
 ├── skills/super-office/
@@ -15,9 +15,11 @@ super-office/
 │   │   ├── preferences.md                # Trí's Office, NĐ30 & Minimalist Deck rules (never overwritten)
 │   │   └── local-skills/                 # Staging drop-zone for local-only office skills
 │   ├── companions/
-│   │   ├── recommender/                  # Deterministic task-to-office recommender (16 archetypes)
+│   │   ├── recommender/                  # Deterministic task-to-office recommender (22 archetypes)
 │   │   ├── vn-nghi-dinh-30/              # Full NĐ 30/2020/NĐ-CP spec (A4, margins, 11 format blocks)
+│   │   ├── vn-admin-templates/           # 8 ready VN admin & business templates (CV, QĐ, TTr, TB, BB, GUQ, PLHĐ, BG)
 │   │   ├── vn-contracts/                 # Statutory map + review checklist + 6 ready VN contract templates
+│   │   ├── google-m365-comms/            # Google Workspace CLI, M365 interop, Email, SOP, ATS Resume playbook
 │   │   ├── minimal-slide-presets/        # 5 clean modern 16:9 slide presets (zero clutter)
 │   │   └── excel-vn-standards/           # 3-layer financial/payroll/VND modeling & LibreOffice audit
 │   └── engines/                          # Read-only vendored upstream snapshots (auto-synced)
@@ -42,27 +44,23 @@ super-office/
 | `tahoe-glass-product-deck` | Rounded `16px` Bento tiles for PPTX & HTML slides | SaaS/app showcases, roadmaps |
 | `mono-architectural-deck` | Crisp monochrome `#FFFFFF`/`#18181B`, 90° diagrams, monospace tags | B2B proposals, architecture, tenders |
 
-## 6 Vietnamese Contract Templates (`companions/vn-contracts/templates/`)
+## 14 Ready Vietnamese Legal & Admin Templates
 
-- `hop-dong-lao-dong.md` (BLLĐ 2019, NĐ 145/2020, TT 10/2020)
-- `hop-dong-dich-vu-b2b.md` (BLDS 2015, LTM 2005 — trần phạt 8%, NĐ 70/2025 HĐĐT)
-- `hop-dong-mua-ban-hang-hoa.md` (LTM 2005, VAT, giao nhận & bảo hành)
-- `hop-dong-thue-nha-mat-bang.md` (BLDS 2015, Luật Nhà ở 2023 / KDBĐS 2023)
-- `thoa-thuan-bao-mat-nda.md` (BLDS 2015, NĐ 13/2023 & Luật BVDLCN 2025)
-- `bien-ban-nghiem-thu-thanh-ly.md` (Đối chiếu khối lượng, công nợ & thanh lý)
+- **6 Hợp đồng chuẩn (`companions/vn-contracts/templates/`):** `hop-dong-lao-dong.md`, `hop-dong-dich-vu-b2b.md`, `hop-dong-mua-ban-hang-hoa.md`, `hop-dong-thue-nha-mat-bang.md`, `thoa-thuan-bao-mat-nda.md`, `bien-ban-nghiem-thu-thanh-ly.md`.
+- **8 Văn bản hành chính & giao dịch (`companions/vn-admin-templates/`):** `cong-van-hanh-chinh.md`, `quyet-dinh-ban-hanh.md`, `to-trinh-de-xuat.md`, `thong-bao-chinh-thuc.md`, `bien-ban-cuoc-hop.md`, `giay-uy-quyen.md`, `phu-luc-hop-dong.md`, `bao-gia-thuong-mai.md`.
 
-## 8-Lane Coverage (14 Engines · 10 Tracked Runtimes)
+## 8-Lane Coverage (19 Engines · 12 Tracked Runtimes)
 
 | Lane | Engines / Companions | Focus |
 |---|---|---|
-| **1** | `vn-nghi-dinh-30`, `vn-docs-nd30` | Nghị định 30/2020/NĐ-CP formatting, Phụ lục I–III & automated `.docx` checker |
-| **2** | `vn-contracts`, `vn-law-check`, `vn-legal-open`, `dnd-office-vn` | 6 VN contract templates, clause review/redline, BVDLCN 2025, TMĐT & GDĐT |
-| **3** | `anthropic-office`, `officecli`, `office-automation` | Programmatic Word `.docx`, forms, track changes & OpenXML |
-| **4** | `excel-vn-standards`, `oria-excel`, `claude-office-pro`, `anthropic-office` | 3-statement/DCF/P&L, VN payroll & BHXH/TNCN, Pivot & KPI dashboards |
+| **1** | `vn-nghi-dinh-30`, `vn-admin-templates`, `vn-docs-nd30` | Nghị định 30/2020/NĐ-CP formatting, 8 admin templates & `.docx` checker |
+| **2** | `vn-contracts`, `vn-law-check`, `vn-legal-open`, `dnd-office-vn` | 6 VN contract templates, clause review/redline, BVDLCN 2025, TMĐT & NĐ 70/2025 |
+| **3** | `anthropic-office`, `officecli`, `office-automation`, `google-workspace-cli` | Programmatic Word `.docx`, Google Docs, forms, track changes & OpenXML |
+| **4** | `excel-vn-standards`, `oria-excel`, `claude-office-pro`, `alireza-office-ops`, `anthropic-office` | 3-statement/DCF/P&L, Month-End Close, VN payroll & BHXH/TNCN, Google Sheets |
 | **5** | `minimal-slide-presets` | 5 curated minimalist modern 16:9 presentation presets |
-| **6** | `officecli`, `oria-powerpoint`, `wshobson-pptx`, `frontend-slides`, `powerpoint-rich` | `.pptx` & interactive HTML decks, Action Titles, clean data charts |
-| **7** | `docling-local`, `anthropic-office/pdf`, `dnd-office-vn` | Docling table/PDF extraction, PDF forms, meeting notes, VN-EN translation |
-| **8** | `recommender` | Deterministic query-to-template/engine routing (`super-office-recommend`) |
+| **6** | `officecli`, `oria-powerpoint`, `wshobson-pptx`, `slidev`, `frontend-slides`, `powerpoint-rich` | `.pptx`, Slidev & HTML decks, Action Titles, investor materials, clean charts |
+| **7** | `google-m365-comms`, `docling-local`, `ecc-office-pack`, `composio-office`, `dnd-office-vn` | Docling OCR, Gmail/Calendar, meeting notes, SOPs, business plans, ATS resumes |
+| **8** | `recommender` | Deterministic query-to-template/engine routing across 22 archetypes (`super-office-recommend`) |
 
 ## Installation & Daily Usage
 
@@ -76,9 +74,10 @@ Examples:
 
 ```bash
 super-office-recommend --query "soan cong van hanh chinh chuan nghi dinh 30" --format docx
-super-office-recommend --query "hop dong dich vu phan mem b2b" --format docx
+super-office-recommend --query "lam giay uy quyen va phu luc hop dong" --format docx
 super-office-recommend --query "excel dong tien va p&l" --format xlsx
 super-office-recommend --query "slide powerpoint toi gian kieu apple" --format pptx
+super-office-recommend --query "doc va ghi du lieu google sheets va gmail" --format xlsx
 super-office-doctor
 super-office-update --sync
 ```

@@ -3,6 +3,34 @@
   "lockFile": "sources.lock.json",
   "watchFile": "UPSTREAM-WATCH.md",
   "engines": {
+    "alireza-office-ops": {
+      "type": "git",
+      "repo": "https://github.com/alirezarezvani/claude-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "finance/skills",
+        "finance/month-end-close",
+        "business-operations/skills",
+        "project-management/skills",
+        "productivity/email",
+        "productivity/meetings",
+        "productivity/weekly-review",
+        "c-level-advisor/general-counsel-advisor"
+      ],
+      "copies": [
+        { "from": "finance/skills", "to": "finance" },
+        { "from": "finance/month-end-close", "to": "finance/month-end-close" },
+        { "from": "business-operations/skills", "to": "business-ops" },
+        { "from": "project-management/skills", "to": "project-mgmt" },
+        { "from": "productivity/email", "to": "productivity/email" },
+        { "from": "productivity/meetings", "to": "productivity/meetings" },
+        { "from": "productivity/weekly-review", "to": "productivity/weekly-review" },
+        { "from": "c-level-advisor/general-counsel-advisor", "to": "legal-exec/general-counsel-advisor" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
     "anthropic-office": {
       "type": "git",
       "repo": "https://github.com/anthropics/skills.git",
@@ -39,6 +67,28 @@
       "generateIndex": true,
       "entrySkill": "INDEX.md"
     },
+    "composio-office": {
+      "type": "git",
+      "repo": "https://github.com/ComposioHQ/awesome-claude-skills.git",
+      "branch": "master",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "meeting-insights-analyzer",
+        "invoice-organizer",
+        "tailored-resume-generator",
+        "file-organizer",
+        "content-research-writer"
+      ],
+      "copies": [
+        { "from": "meeting-insights-analyzer", "to": "meeting-insights-analyzer" },
+        { "from": "invoice-organizer", "to": "invoice-organizer" },
+        { "from": "tailored-resume-generator", "to": "tailored-resume-generator" },
+        { "from": "file-organizer", "to": "file-organizer" },
+        { "from": "content-research-writer", "to": "content-research-writer" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
     "dnd-office-vn": {
       "type": "git",
       "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
@@ -59,6 +109,9 @@
         "business-sales/general-counsel-advisor",
         "business-sales/law-source-check",
         "business-sales/invoice-organizer",
+        "business-sales/business-plan-writer",
+        "business-sales/kpi-reporting",
+        "business-sales/onboarding-playbook",
         "slides-presentation/artifact-template-simple-light-mode",
         "slides-presentation/artifact-template-simple-dark-mode",
         "slides-presentation/artifact-template-business-review",
@@ -69,6 +122,7 @@
         "slides-presentation/data-to-slide",
         "slides-presentation/convert-to-slides",
         "slides-presentation/sop-builder",
+        "slides-presentation/budget-financial-planning-pro",
         "productivity-office/artifact-template-legal-memorandum",
         "productivity-office/artifact-template-strategy-memorandum",
         "productivity-office/convert-to-doc",
@@ -77,6 +131,14 @@
         "productivity-office/rewrite-vn",
         "productivity-office/translate-pro-vn-en",
         "productivity-office/meeting-notes-ai",
+        "productivity-office/email-pro",
+        "productivity-office/executive-resume-writer",
+        "productivity-office/resume-ats-optimizer",
+        "productivity-office/cover-letter-writer",
+        "productivity-office/meeting-prep-brief",
+        "productivity-office/weekly-review",
+        "legal-hr-ops/performance-review-writer",
+        "legal-hr-ops/job-description-analyzer",
         "finance/pdf-fill-studio"
       ],
       "copies": [
@@ -112,7 +174,19 @@
         { "from": "productivity-office/translate-pro-vn-en", "to": "office-docs-pdf/translate-pro-vn-en" },
         { "from": "productivity-office/meeting-notes-ai", "to": "office-docs-pdf/meeting-notes-ai" },
         { "from": "business-sales/invoice-organizer", "to": "office-docs-pdf/invoice-organizer" },
-        { "from": "finance/pdf-fill-studio", "to": "office-docs-pdf/pdf-fill-studio" }
+        { "from": "finance/pdf-fill-studio", "to": "office-docs-pdf/pdf-fill-studio" },
+        { "from": "productivity-office/email-pro", "to": "hr-comms-biz/email-pro" },
+        { "from": "productivity-office/executive-resume-writer", "to": "hr-comms-biz/executive-resume-writer" },
+        { "from": "productivity-office/resume-ats-optimizer", "to": "hr-comms-biz/resume-ats-optimizer" },
+        { "from": "productivity-office/cover-letter-writer", "to": "hr-comms-biz/cover-letter-writer" },
+        { "from": "productivity-office/meeting-prep-brief", "to": "hr-comms-biz/meeting-prep-brief" },
+        { "from": "productivity-office/weekly-review", "to": "hr-comms-biz/weekly-review" },
+        { "from": "slides-presentation/budget-financial-planning-pro", "to": "hr-comms-biz/budget-financial-planning-pro" },
+        { "from": "business-sales/business-plan-writer", "to": "hr-comms-biz/business-plan-writer" },
+        { "from": "business-sales/kpi-reporting", "to": "hr-comms-biz/kpi-reporting" },
+        { "from": "business-sales/onboarding-playbook", "to": "hr-comms-biz/onboarding-playbook" },
+        { "from": "legal-hr-ops/performance-review-writer", "to": "hr-comms-biz/performance-review-writer" },
+        { "from": "legal-hr-ops/job-description-analyzer", "to": "hr-comms-biz/job-description-analyzer" }
       ],
       "generateIndex": true,
       "entrySkill": "INDEX.md"
@@ -127,6 +201,25 @@
       ],
       "entrySkill": "SKILL.md"
     },
+    "ecc-office-pack": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "skills/investor-materials",
+        "skills/finance-billing-ops",
+        "skills/email-ops",
+        "skills/nutrient-document-processing",
+        "skills/docs-governance",
+        "skills/competitive-report-structure"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
     "frontend-slides": {
       "type": "git",
       "repo": "https://github.com/zarazhangrui/frontend-slides.git",
@@ -139,6 +232,39 @@
         { "from": "plugins/frontend-slides/skills/frontend-slides", "to": "." }
       ],
       "entrySkill": "SKILL.md"
+    },
+    "google-workspace-cli": {
+      "type": "git",
+      "repo": "https://github.com/googleworkspace/cli.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": [
+        "skills/gws-docs",
+        "skills/gws-docs-write",
+        "skills/gws-sheets",
+        "skills/gws-sheets-read",
+        "skills/gws-sheets-append",
+        "skills/gws-slides",
+        "skills/gws-drive",
+        "skills/gws-drive-upload",
+        "skills/gws-gmail",
+        "skills/gws-gmail-read",
+        "skills/gws-gmail-send",
+        "skills/gws-gmail-reply",
+        "skills/gws-gmail-triage",
+        "skills/gws-calendar",
+        "skills/gws-calendar-agenda",
+        "skills/gws-calendar-insert",
+        "skills/gws-forms",
+        "skills/gws-meet",
+        "skills/gws-tasks",
+        "skills/gws-workflow-email-to-task"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
     },
     "office-automation": {
       "type": "git",
@@ -221,6 +347,17 @@
       ],
       "entrySkill": "SKILL.md"
     },
+    "slidev": {
+      "type": "git",
+      "repo": "https://github.com/slidevjs/slidev.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/slidev"],
+      "copies": [
+        { "from": "skills/slidev", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
     "vn-docs-nd30": {
       "type": "git",
       "repo": "https://github.com/bGiaHuy/vietnamese-docs-style.git",
@@ -287,6 +424,11 @@
       "branch": "main",
       "role": "Single-binary Word/Excel/PowerPoint automation engine for AI agents"
     },
+    "google-workspace-cli": {
+      "repo": "https://github.com/googleworkspace/cli.git",
+      "branch": "main",
+      "role": "Official CLI for Google Docs, Sheets, Slides, Drive, Gmail & Calendar"
+    },
     "markitdown": {
       "repo": "https://github.com/microsoft/markitdown.git",
       "branch": "main",
@@ -321,6 +463,11 @@
       "repo": "https://github.com/exceljs/exceljs.git",
       "branch": "master",
       "role": "Node.js Excel workbook reader/writer with formulas & styling"
+    },
+    "slidev": {
+      "repo": "https://github.com/slidevjs/slidev.git",
+      "branch": "main",
+      "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",

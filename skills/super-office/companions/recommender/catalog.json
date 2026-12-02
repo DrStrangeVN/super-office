@@ -13,6 +13,12 @@
       "formatDefault": "docx",
       "styleNote": "NĐ 30/2020 thể thức + viện dẫn BLDS 2015 / BLLĐ 2019 / LTM 2005 (trần phạt 8%) / NĐ 123 & 70/2025 / Luật BVDLCN 2025"
     },
+    "google-m365-comms": {
+      "name": "Google Workspace, Executive Comms & HR Pack",
+      "file": "companions/google-m365-comms/SKILL.md",
+      "formatDefault": "docx",
+      "styleNote": "Google Docs/Sheets/Slides/Gmail CLI, Email gọn rõ Next Step, Biên bản Action Items, CV chuẩn ATS"
+    },
     "excel-vn-model": {
       "name": "3-Layer Dynamic Excel Financial & HR Model",
       "file": "companions/excel-vn-standards/SKILL.md",
@@ -61,6 +67,8 @@
         "the thuc", "giay gioi thieu", "giay moi", "van ban nha nuoc", "van ban hanh chinh"
       ],
       "templateRefs": [
+        "companions/vn-admin-templates/cong-van-hanh-chinh.md",
+        "companions/vn-admin-templates/thong-bao-chinh-thuc.md",
         "companions/vn-nghi-dinh-30/SKILL.md"
       ],
       "engineRefs": [
@@ -75,14 +83,15 @@
     },
     {
       "id": "vn-quyet-dinh-to-trinh",
-      "title": "Quyết định / Tờ trình / Báo cáo / Biên bản NĐ 30",
+      "title": "Quyết định / Tờ trình / Quy chế nội bộ NĐ 30",
       "formats": ["docx", "pdf"],
       "primaryPreset": "vn-nd30-admin",
       "keywords": [
-        "quyet dinh", "to trinh", "bao cao", "ke hoach", "bien ban cuoc hop", "quy che",
-        "bo nhiem", "khen thuong", "de xuat", "chu truong"
+        "quyet dinh", "to trinh", "ke hoach", "quy che", "bo nhiem", "khen thuong", "chu truong"
       ],
       "templateRefs": [
+        "companions/vn-admin-templates/quyet-dinh-ban-hanh.md",
+        "companions/vn-admin-templates/to-trinh-de-xuat.md",
         "companions/vn-nghi-dinh-30/SKILL.md"
       ],
       "engineRefs": [
@@ -94,6 +103,51 @@
         "Ghi đúng ký hiệu viết tắt Phụ lục III (QĐ, TTr, BC, BB, KH, QC)",
         "Quyền hạn ký (TM. / KT. / TL. / TUQ.) viết IN HOA, đứng, đậm",
         "Kiểm tra viết hoa danh từ riêng & chức danh theo Phụ lục II NĐ 30"
+      ]
+    },
+    {
+      "id": "vn-phu-luc-uy-quyen",
+      "title": "Phụ lục Hợp đồng & Giấy Ủy quyền (BLDS 2015)",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "phu luc hop dong", "phu luc", "plhd", "uy quyen", "giay uy quyen", "gia han hop dong", "sua doi hop dong"
+      ],
+      "templateRefs": [
+        "companions/vn-admin-templates/phu-luc-hop-dong.md",
+        "companions/vn-admin-templates/giay-uy-quyen.md",
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-legal-contracts/SKILL.md",
+        "engines/anthropic-office/docx/SKILL.md"
+      ],
+      "rules": [
+        "Giấy ủy quyền phải nêu rõ phạm vi công việc, quyền ủy quyền lại (có/không) và thời hạn theo Điều 138-143 BLDS 2015",
+        "Phụ lục hợp đồng phải dẫn chiếu chính xác số & ngày Hợp đồng gốc và khẳng định các điều khoản còn lại giữ nguyên",
+        "Đảm bảo người ký có đúng thẩm quyền đại diện theo pháp luật hoặc ủy quyền hợp lệ"
+      ]
+    },
+    {
+      "id": "vn-bao-gia-proposal",
+      "title": "Báo giá Thương mại B2B & Đề xuất Dự án (Proposal)",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "bao gia", "bang bao gia", "chao gia", "de xuat thuong mai", "quotation", "b2b proposal"
+      ],
+      "templateRefs": [
+        "companions/vn-admin-templates/bao-gia-thuong-mai.md",
+        "companions/vn-contracts/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/contract-and-proposal-writer/SKILL.md",
+        "engines/ecc-office-pack/finance-billing-ops/SKILL.md"
+      ],
+      "rules": [
+        "Ghi rõ thời hạn hiệu lực báo giá, đơn giá chưa/đã VAT (8%/10%) và tiến độ thanh toán",
+        "Canh phải toàn bộ cột số tiền VND và giữ bảng báo giá gọn trong 1-2 trang",
+        "Kèm thông tin MST, số tài khoản và đầu mối xác nhận"
       ]
     },
     {
@@ -258,19 +312,91 @@
       ]
     },
     {
+      "id": "vn-bien-ban-hop-email",
+      "title": "Biên bản Cuộc họp, SOP, Weekly Review & Email Doanh nghiệp",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "google-m365-comms",
+      "keywords": [
+        "bien ban hop", "bien ban cuoc hop", "meeting notes", "action items", "email",
+        "viet email", "sop", "quy trinh", "weekly review", "thu thuong mai"
+      ],
+      "templateRefs": [
+        "companions/vn-admin-templates/bien-ban-cuoc-hop.md",
+        "companions/google-m365-comms/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/hr-comms-biz/email-pro/SKILL.md",
+        "engines/composio-office/meeting-insights-analyzer/SKILL.md",
+        "engines/ecc-office-pack/email-ops/SKILL.md"
+      ],
+      "rules": [
+        "Mọi biên bản họp phải có bảng Action Items (Đầu việc · Người phụ trách · Deadline)",
+        "Email doanh nghiệp đi thẳng vào mục đích trong 2 dòng đầu và chốt Next Step rõ ràng",
+        "SOP trình bày rõ RACI và checklist kiểm tra cuối quy trình"
+      ]
+    },
+    {
+      "id": "google-workspace-ops",
+      "title": "Google Workspace (Docs, Sheets, Slides, Drive, Gmail, Calendar)",
+      "formats": ["docx", "xlsx", "pptx"],
+      "primaryPreset": "google-m365-comms",
+      "keywords": [
+        "google workspace", "gws", "google docs", "google sheets", "google slides",
+        "google drive", "gmail", "google calendar", "meet", "forms"
+      ],
+      "templateRefs": [
+        "companions/google-m365-comms/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/google-workspace-cli/INDEX.md",
+        "engines/google-workspace-cli/gws-sheets/SKILL.md",
+        "engines/google-workspace-cli/gws-docs/SKILL.md"
+      ],
+      "rules": [
+        "Dùng đúng gws CLI sub-skill cho từng ứng dụng (gws-docs, gws-sheets, gws-gmail, gws-calendar)",
+        "Khi ghi Google Sheets, giữ cấu trúc bảng phẳng và công thức chuẩn (không ghi đè công thức bằng giá trị cứng)",
+        "Xác nhận người nhận và nội dung trước khi gửi Gmail hoặc chia sẻ file Drive ra ngoài"
+      ]
+    },
+    {
+      "id": "resume-cv-hr-pack",
+      "title": "CV / Resume Chuẩn ATS, Cover Letter & Đánh giá Nhân sự",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "google-m365-comms",
+      "keywords": [
+        "cv", "resume", "cover letter", "thu ung tuyen", "ats", "tuyen dung", "jd",
+        "job description", "danh gia nhan su", "performance review", "onboarding"
+      ],
+      "templateRefs": [
+        "companions/google-m365-comms/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/hr-comms-biz/executive-resume-writer/SKILL.md",
+        "engines/dnd-office-vn/hr-comms-biz/resume-ats-optimizer/SKILL.md",
+        "engines/composio-office/tailored-resume-generator/SKILL.md"
+      ],
+      "rules": [
+        "Dùng bố cục 1 cột tối giản sạch sẽ, tránh text-box nhiều tầng gây lỗi đọc ATS",
+        "Mọi gạch đầu dòng kinh nghiệm phải lượng hóa bằng số liệu/tác động thực tế",
+        "Xuất PDF từ DOCX sạch lỗi ngắt trang & dấu tiếng Việt"
+      ]
+    },
+    {
       "id": "excel-financial-model",
-      "title": "Excel Tài chính, Dòng tiền (Cashflow), P&L & DCF",
+      "title": "Excel Tài chính, Dòng tiền (Cashflow), P&L, DCF & Month-End Close",
       "formats": ["xlsx"],
       "primaryPreset": "excel-vn-model",
       "keywords": [
         "excel", "xlsx", "dong tien", "cashflow", "tai chinh", "p&l", "bao cao tai chinh",
-        "dcf", "financial model", "du toan", "ngan sach", "bang tinh", "loi nhuan", "chi phi"
+        "dcf", "financial model", "du toan", "ngan sach", "bang tinh", "loi nhuan", "chi phi",
+        "month end close", "ke toan"
       ],
       "templateRefs": [
         "companions/excel-vn-standards/SKILL.md"
       ],
       "engineRefs": [
         "engines/oria-excel/INDEX.md",
+        "engines/alireza-office-ops/INDEX.md",
         "engines/anthropic-office/xlsx/SKILL.md",
         "engines/officecli/officecli-financial-model/SKILL.md"
       ],
@@ -351,12 +477,12 @@
     },
     {
       "id": "ppt-consulting-board",
-      "title": "PowerPoint Báo cáo Ban Giám Đốc / Chiến lược / Tài chính (SCQA)",
+      "title": "PowerPoint Báo cáo Ban Giám Đốc / Chiến lược / Đầu tư (SCQA)",
       "formats": ["pptx"],
       "primaryPreset": "consulting-scqa-clean",
       "keywords": [
         "bao cao quy", "ban giam doc", "board deck", "chien luoc", "kinh doanh", "consulting",
-        "mckinsey", "business review", "tong ket", "ke hoach nam"
+        "mckinsey", "business review", "tong ket", "ke hoach nam", "investor", "goi von"
       ],
       "templateRefs": [
         "companions/minimal-slide-presets/consulting-scqa-clean.md",
@@ -364,8 +490,8 @@
       ],
       "engineRefs": [
         "engines/oria-powerpoint/INDEX.md",
-        "engines/wshobson-pptx/INDEX.md",
-        "engines/dnd-office-vn/minimal-slides/artifact-template-business-review/SKILL.md"
+        "engines/ecc-office-pack/investor-materials/SKILL.md",
+        "engines/wshobson-pptx/INDEX.md"
       ],
       "rules": [
         "Action Title ở mỗi slide phải là câu kết luận hoàn chỉnh (không đặt tiêu đề chung chung)",
@@ -398,6 +524,27 @@
       ]
     },
     {
+      "id": "slidev-marp-tech-deck",
+      "title": "Slidev / Markdown Developer & Tech Presentation",
+      "formats": ["html", "pdf"],
+      "primaryPreset": "mono-architectural-deck",
+      "keywords": [
+        "slidev", "markdown slide", "marp", "tech talk", "developer slide", "demo code"
+      ],
+      "templateRefs": [
+        "companions/minimal-slide-presets/mono-architectural-deck.md"
+      ],
+      "engineRefs": [
+        "engines/slidev/SKILL.md",
+        "engines/frontend-slides/SKILL.md"
+      ],
+      "rules": [
+        "Code block rõ tương phản, highlight đúng dòng đang giải thích, không nhồi chữ nhỏ",
+        "Giữ phong cách đơn sắc sạch, sơ đồ Mermaid hoặc khối 90° dễ đọc từ xa",
+        "Hỗ trợ export PDF hoặc chạy dev server thuyết trình trực tiếp"
+      ]
+    },
+    {
       "id": "pdf-ocr-convert-fill",
       "title": "PDF Parsing, Điền biểu mẫu, Tách ghép & Chuyển đổi Markdown/Word",
       "formats": ["pdf", "docx"],
@@ -411,7 +558,7 @@
       "engineRefs": [
         "engines/docling-local/SKILL.md",
         "engines/anthropic-office/pdf/SKILL.md",
-        "engines/dnd-office-vn/office-docs-pdf/pdf-fill-studio/SKILL.md"
+        "engines/ecc-office-pack/nutrient-document-processing/SKILL.md"
       ],
       "rules": [
         "Ưu tiên Docling để trích xuất bảng phức tạp và cấu trúc nhiều cột từ PDF sang Markdown/JSON",

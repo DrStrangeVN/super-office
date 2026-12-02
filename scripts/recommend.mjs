@@ -176,6 +176,10 @@ function runSelfTest(catalog) {
     { query: "lap file excel dong tien du an va p&l", format: "xlsx", expect: "excel-financial-model" },
     { query: "lam slide powerpoint toi gian dep kieu apple", format: "pptx", expect: "ppt-apple-keynote" },
     { query: "ra soat dieu khoan rui ro hop dong dich vu", format: "docx", expect: "vn-contract-review-audit" },
+    { query: "lam giay uy quyen va phu luc hop dong", format: "docx", expect: "vn-phu-luc-uy-quyen" },
+    { query: "doc va ghi du lieu google sheets va gmail", format: "xlsx", expect: "google-workspace-ops" },
+    { query: "tao slidev markdown cho buoi tech talk", format: "html", expect: "slidev-marp-tech-deck" },
+    { query: "viet cv resume chuan ats xin viec", format: "docx", expect: "resume-cv-hr-pack" },
   ];
 
   for (const p of probes) {

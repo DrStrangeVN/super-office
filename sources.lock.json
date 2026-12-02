@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T01:40:45.811Z",
+  "updatedAt": "2026-12-02T01:50:54.260Z",
   "engines": {
+    "alireza-office-ops": {
+      "type": "git",
+      "repo": "https://github.com/alirezarezvani/claude-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
+      "commitDate": "2026-11-30T06:14:50+01:00",
+      "fileCount": 304
+    },
     "anthropic-office": {
       "type": "git",
       "repo": "https://github.com/anthropics/skills.git",
@@ -22,6 +32,16 @@
       "commitDate": "2026-04-08T17:51:52+09:00",
       "fileCount": 25
     },
+    "composio-office": {
+      "type": "git",
+      "repo": "https://github.com/ComposioHQ/awesome-claude-skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
+      "commitDate": "2026-07-24T13:18:01+05:30",
+      "fileCount": 6
+    },
     "dnd-office-vn": {
       "type": "git",
       "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
@@ -30,7 +50,7 @@
       "branch": "master",
       "sha": "fd0c17a5d9cb97d169946224d87d6c089fbe2c75",
       "commitDate": "2026-11-30T12:45:19+07:00",
-      "fileCount": 218
+      "fileCount": 232
     },
     "docling-local": {
       "type": "local",
@@ -39,6 +59,16 @@
       "entrySkill": "SKILL.md",
       "version": "local-2026-12-02",
       "fileCount": 7
+    },
+    "ecc-office-pack": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "commitDate": "2026-11-19T20:13:45-05:00",
+      "fileCount": 11
     },
     "frontend-slides": {
       "type": "git",
@@ -49,6 +79,16 @@
       "sha": "9906a34d640d2111f724544cbc50f7f130569ae1",
       "commitDate": "2026-06-23T13:08:18-07:00",
       "fileCount": 79
+    },
+    "google-workspace-cli": {
+      "type": "git",
+      "repo": "https://github.com/googleworkspace/cli.git",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+      "commitDate": "2026-11-24T16:29:50-05:00",
+      "fileCount": 21
     },
     "office-automation": {
       "type": "git",
@@ -99,6 +139,16 @@
       "sha": "a39cd8cfba332741a96d52bebd2bb378b638364e",
       "commitDate": "2026-03-17T22:50:58+08:00",
       "fileCount": 11
+    },
+    "slidev": {
+      "type": "git",
+      "repo": "https://github.com/slidevjs/slidev.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "dd05e1d93e4fd1aa23ff68714f25886abac92be2",
+      "commitDate": "2026-11-29T18:41:23+09:00",
+      "fileCount": 55
     },
     "vn-docs-nd30": {
       "type": "git",
@@ -160,6 +210,12 @@
       "role": "Node.js Excel workbook reader/writer with formulas & styling",
       "sha": "5bed18b45e824f409b08456b59b87430ded023ab"
     },
+    "google-workspace-cli": {
+      "repo": "https://github.com/googleworkspace/cli.git",
+      "branch": "main",
+      "role": "Official CLI for Google Docs, Sheets, Slides, Drive, Gmail & Calendar",
+      "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce"
+    },
     "markitdown": {
       "repo": "https://github.com/microsoft/markitdown.git",
       "branch": "main",
@@ -195,6 +251,12 @@
       "branch": "master",
       "role": "Python OpenXML PowerPoint (.pptx) generator",
       "sha": "278b47b1dedd5b46ee84c286e77cdfb0bf4594be"
+    },
+    "slidev": {
+      "repo": "https://github.com/slidevjs/slidev.git",
+      "branch": "main",
+      "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos",
+      "sha": "dd05e1d93e4fd1aa23ff68714f25886abac92be2"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",

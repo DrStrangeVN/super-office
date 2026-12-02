@@ -4,6 +4,23 @@ Upstream: https://github.com/DrStrangeVN/dnd-skill-library.git
 
 Read **only** the specific `SKILL.md` needed for the current task.
 
+## hr-comms-biz
+
+| Skill | Entry | Purpose |
+|---|---|---|
+| `budget-financial-planning-pro` | [hr-comms-biz/budget-financial-planning-pro/SKILL.md](hr-comms-biz/budget-financial-planning-pro/SKILL.md) | Biến yêu cầu ngắn hoặc dữ liệu tài chính hiện có thành hệ thống FP&A hoàn chỉnh gồm budget, revenue planning, OPEX/CAPEX, payroll, cashflow, forecast, rolling forecast, budget vs actual, variance, scenario, profitability |
+| `business-plan-writer` | [hr-comms-biz/business-plan-writer/SKILL.md](hr-comms-biz/business-plan-writer/SKILL.md) | Write complete business plans — executive summary, market analysis, financials, and investor-ready narratives. |
+| `cover-letter-writer` | [hr-comms-biz/cover-letter-writer/SKILL.md](hr-comms-biz/cover-letter-writer/SKILL.md) | Write concise, role-specific cover letters that connect the candidate's story to the employer's needs. |
+| `email-pro` | [hr-comms-biz/email-pro/SKILL.md](hr-comms-biz/email-pro/SKILL.md) | Master professional email — inbox zero systems, high-impact writing, etiquette, and managing email at scale. |
+| `executive-resume-writer` | [hr-comms-biz/executive-resume-writer/SKILL.md](hr-comms-biz/executive-resume-writer/SKILL.md) | Create C-suite and VP-level resumes emphasizing strategic leadership, P&L ownership, and board-level impact. Use when the user mentions executive, C-suite, CEO, CFO, CTO, VP, director, or senior leadership resume. |
+| `job-description-analyzer` | [hr-comms-biz/job-description-analyzer/SKILL.md](hr-comms-biz/job-description-analyzer/SKILL.md) | Analyze job postings, calculate match scores, identify gaps, and create an application strategy. Use when the user shares a job description or asks to evaluate fit, match score, or gaps against a posting. |
+| `kpi-reporting` | [hr-comms-biz/kpi-reporting/SKILL.md](hr-comms-biz/kpi-reporting/SKILL.md) | Prepare KPI readouts, scorecards, WBR/MBR/QBR updates, and executive summaries from quantitative business or product metrics; use when the task is to report status, compare against targets, explain validated drivers, and |
+| `meeting-prep-brief` | [hr-comms-biz/meeting-prep-brief/SKILL.md](hr-comms-biz/meeting-prep-brief/SKILL.md) | Prepare for any meeting in minutes: build a 5-minute brief (purpose, people, your goal, questions, materials), research attendees, and capture decisions and action items afterward. Use when someone asks to prep for a mee |
+| `onboarding-playbook` | [hr-comms-biz/onboarding-playbook/SKILL.md](hr-comms-biz/onboarding-playbook/SKILL.md) | Design SaaS user onboarding — activation flows, checklists, empty states, and time-to-value optimization. |
+| `performance-review-writer` | [hr-comms-biz/performance-review-writer/SKILL.md](hr-comms-biz/performance-review-writer/SKILL.md) | Write compelling self-assessments and peer reviews with evidence-backed impact narratives. |
+| `resume-ats-optimizer` | [hr-comms-biz/resume-ats-optimizer/SKILL.md](hr-comms-biz/resume-ats-optimizer/SKILL.md) | Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match. Use when the user mentions ATS, applicant tracking, keyword optimization, parsing, or getting past resume screening sof |
+| `weekly-review` | [hr-comms-biz/weekly-review/SKILL.md](hr-comms-biz/weekly-review/SKILL.md) | Run a weekly review that keeps your whole system trusted: capture, clarify, calendar, and project check-ins. Use when tasks slip, the system goes stale, or weeks feel reactive. |
+
 ## minimal-slides
 
 | Skill | Entry | Purpose |

@@ -430,12 +430,29 @@ function validateRepo(manifest) {
     "recommender/SKILL.md",
     "vn-nghi-dinh-30/SKILL.md",
     "vn-contracts/SKILL.md",
+    "vn-admin-templates/INDEX.md",
+    "google-m365-comms/SKILL.md",
     "minimal-slide-presets/INDEX.md",
     "excel-vn-standards/SKILL.md",
   ];
   for (const rel of companions) {
     const p = path.join(skillRoot, "companions", rel);
     if (!fs.existsSync(p)) errors.push(`Missing companion file: companions/${rel}`);
+  }
+
+  const adminTemplates = [
+    "cong-van-hanh-chinh.md",
+    "quyet-dinh-ban-hanh.md",
+    "to-trinh-de-xuat.md",
+    "thong-bao-chinh-thuc.md",
+    "bien-ban-cuoc-hop.md",
+    "giay-uy-quyen.md",
+    "phu-luc-hop-dong.md",
+    "bao-gia-thuong-mai.md",
+  ];
+  for (const t of adminTemplates) {
+    const p = path.join(skillRoot, "companions/vn-admin-templates", t);
+    if (!fs.existsSync(p)) errors.push(`Missing VN admin template: companions/vn-admin-templates/${t}`);
   }
 
   const contracts = [
@@ -553,7 +570,7 @@ function validateRepo(manifest) {
   }
   const count = Object.keys(manifest.engines).length;
   console.log(
-    `Validation passed: core SKILL.md, overrides, 5 companions, 6 VN contracts, 5 slide presets, recommender catalog, lockfile, and all ${count} engines verified.`
+    `Validation passed: core SKILL.md, overrides, 7 companions, 6 VN contracts, 8 VN admin templates, 5 slide presets, recommender catalog, lockfile, and all ${count} engines verified.`
   );
 }
 
