@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.pytest_cache/
+.test-deps/
+.codex/
+artifacts/
+.tools/
+dist/
+/research/
+.vndocs-cache/

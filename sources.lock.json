@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02T01:40:45.811Z",
+  "engines": {
+    "anthropic-office": {
+      "type": "git",
+      "repo": "https://github.com/anthropics/skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "commitDate": "2026-12-01T18:11:23-05:00",
+      "fileCount": 204
+    },
+    "claude-office-pro": {
+      "type": "git",
+      "repo": "https://github.com/fivetaku/claude-office-skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "039902691e7d0a735ef4e67ee007d7832da9fcab",
+      "commitDate": "2026-04-08T17:51:52+09:00",
+      "fileCount": 25
+    },
+    "dnd-office-vn": {
+      "type": "git",
+      "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "fd0c17a5d9cb97d169946224d87d6c089fbe2c75",
+      "commitDate": "2026-11-30T12:45:19+07:00",
+      "fileCount": 218
+    },
+    "docling-local": {
+      "type": "local",
+      "repo": "local://agents/skills/docling",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "version": "local-2026-12-02",
+      "fileCount": 7
+    },
+    "frontend-slides": {
+      "type": "git",
+      "repo": "https://github.com/zarazhangrui/frontend-slides.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "commitDate": "2026-06-23T13:08:18-07:00",
+      "fileCount": 79
+    },
+    "office-automation": {
+      "type": "git",
+      "repo": "https://github.com/tfriedel/claude-office-skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "d4241e43b60e8f96b0a80c3b1eb75fe8858437c0",
+      "commitDate": "2026-04-01T13:49:29+02:00",
+      "fileCount": 127
+    },
+    "officecli": {
+      "type": "git",
+      "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "257d8763d4ef5d464d998380c044dcf9866b094a",
+      "commitDate": "2026-12-01T02:56:59+08:00",
+      "fileCount": 93
+    },
+    "oria-excel": {
+      "type": "git",
+      "repo": "https://github.com/andreworia/claude-excel-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "d55b37d4d5710d37e35b476eab4a6bc0983cc32c",
+      "commitDate": "2026-09-08T18:10:27+03:00",
+      "fileCount": 13
+    },
+    "oria-powerpoint": {
+      "type": "git",
+      "repo": "https://github.com/andreworia/claude-powerpoint-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "45f80c2fab1ea7fc4d78b09b3c7c51d0ab4fc44a",
+      "commitDate": "2026-09-08T18:10:21+03:00",
+      "fileCount": 13
+    },
+    "powerpoint-rich": {
+      "type": "git",
+      "repo": "https://github.com/Noi1r/powerpoint-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "a39cd8cfba332741a96d52bebd2bb378b638364e",
+      "commitDate": "2026-03-17T22:50:58+08:00",
+      "fileCount": 11
+    },
+    "vn-docs-nd30": {
+      "type": "git",
+      "repo": "https://github.com/bGiaHuy/vietnamese-docs-style.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "5e0d46ab01ae7142ca70210d5937043bdf9aaaf8",
+      "commitDate": "2026-11-27T17:33:29+07:00",
+      "fileCount": 92
+    },
+    "vn-law-check": {
+      "type": "git",
+      "repo": "https://github.com/mhfed/vn-law-check.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "eb28d477596013872a12f40c7c55b8ed4807ac84",
+      "commitDate": "2026-11-25T11:21:25+07:00",
+      "fileCount": 22
+    },
+    "vn-legal-open": {
+      "type": "git",
+      "repo": "https://github.com/ThomasMoreAI/legal-skills-open.git",
+      "license": "Apache-2.0",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "2896ce4c0ca1632b43efb29647c2811eadc89247",
+      "commitDate": "2026-10-13T00:51:43+04:00",
+      "fileCount": 18
+    },
+    "wshobson-pptx": {
+      "type": "git",
+      "repo": "https://github.com/wshobson/agents.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "c96b5f6552dba32e4492307493ee613581430715",
+      "commitDate": "2026-11-24T09:32:25-05:00",
+      "fileCount": 19
+    }
+  },
+  "trackedRuntimes": {
+    "docling": {
+      "repo": "https://github.com/docling-project/docling.git",
+      "branch": "main",
+      "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
+      "sha": "d84605b945259fc142368224ec0832a4cb8e9a77"
+    },
+    "docx-js": {
+      "repo": "https://github.com/dolanmiu/docx.git",
+      "branch": "master",
+      "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
+      "sha": "8fed97ef529a6e467fc23cf07d41c07f15823df7"
+    },
+    "exceljs": {
+      "repo": "https://github.com/exceljs/exceljs.git",
+      "branch": "master",
+      "role": "Node.js Excel workbook reader/writer with formulas & styling",
+      "sha": "5bed18b45e824f409b08456b59b87430ded023ab"
+    },
+    "markitdown": {
+      "repo": "https://github.com/microsoft/markitdown.git",
+      "branch": "main",
+      "role": "Microsoft Python converter from Office/PDF files to clean Markdown",
+      "sha": "34539c81911751f5118891b4b7958411f7ff2b9a"
+    },
+    "marp-cli": {
+      "repo": "https://github.com/marp-team/marp-cli.git",
+      "branch": "main",
+      "role": "Markdown-to-PPTX/PDF minimalist presentation compiler",
+      "sha": "ffc4128626cbc64965fe1cc805717c6d4438c384"
+    },
+    "officecli": {
+      "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
+      "branch": "main",
+      "role": "Single-binary Word/Excel/PowerPoint automation engine for AI agents",
+      "sha": "257d8763d4ef5d464d998380c044dcf9866b094a"
+    },
+    "pptxgenjs": {
+      "repo": "https://github.com/gitbrent/PptxGenJS.git",
+      "branch": "master",
+      "role": "JavaScript/TypeScript PowerPoint (.pptx) generator",
+      "sha": "3c9ec1b687c174952166f6a34b5e87ebf69fa469"
+    },
+    "python-docx": {
+      "repo": "https://github.com/python-openxml/python-docx.git",
+      "branch": "master",
+      "role": "Python OpenXML Word (.docx) generator & style builder",
+      "sha": "e45454602b53e8e572b179ccf1c91093ec9f4ed7"
+    },
+    "python-pptx": {
+      "repo": "https://github.com/scanny/python-pptx.git",
+      "branch": "master",
+      "role": "Python OpenXML PowerPoint (.pptx) generator",
+      "sha": "278b47b1dedd5b46ee84c286e77cdfb0bf4594be"
+    },
+    "typst": {
+      "repo": "https://github.com/typst/typst.git",
+      "branch": "main",
+      "role": "Fast modern typesetting engine for clean minimalist PDF reports & contracts",
+      "sha": "4c81d157b91ecdd87280e2314bf8db9d29e2d91f"
+    }
+  }
+}

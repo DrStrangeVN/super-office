@@ -1,0 +1,336 @@
+{
+  "enginesDir": "skills/super-office/engines",
+  "lockFile": "sources.lock.json",
+  "watchFile": "UPSTREAM-WATCH.md",
+  "engines": {
+    "anthropic-office": {
+      "type": "git",
+      "repo": "https://github.com/anthropics/skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "skills/docx",
+        "skills/xlsx",
+        "skills/pptx",
+        "skills/pdf",
+        "skills/doc-coauthoring",
+        "skills/internal-comms",
+        "skills/theme-factory"
+      ],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "claude-office-pro": {
+      "type": "git",
+      "repo": "https://github.com/fivetaku/claude-office-skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "claude-in-excel",
+        "claude-in-powerpoint"
+      ],
+      "copies": [
+        { "from": "claude-in-excel", "to": "excel" },
+        { "from": "claude-in-powerpoint", "to": "powerpoint" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "dnd-office-vn": {
+      "type": "git",
+      "repo": "https://github.com/DrStrangeVN/dnd-skill-library.git",
+      "branch": "master",
+      "license": "MIT",
+      "sparsePaths": [
+        "design-uiux/vietnamese-legal-contracts",
+        "design-uiux/vietnamese-government-public-service",
+        "design-uiux/vietnamese-business-comms",
+        "design-uiux/vietnamese-hr-recruitment",
+        "design-uiux/vietnamese-finance-copy",
+        "design-uiux/vietnamese-real-estate-construction",
+        "business-sales/contract-document",
+        "business-sales/contract-review",
+        "business-sales/contract-compare",
+        "business-sales/contract-and-proposal-writer",
+        "business-sales/clause-rewrite",
+        "business-sales/general-counsel-advisor",
+        "business-sales/law-source-check",
+        "business-sales/invoice-organizer",
+        "slides-presentation/artifact-template-simple-light-mode",
+        "slides-presentation/artifact-template-simple-dark-mode",
+        "slides-presentation/artifact-template-business-review",
+        "slides-presentation/artifact-template-operating-review",
+        "slides-presentation/artifact-template-project-kickoff",
+        "slides-presentation/deck-consulting-storyline-deck",
+        "slides-presentation/deck-architectural-project-deck",
+        "slides-presentation/data-to-slide",
+        "slides-presentation/convert-to-slides",
+        "slides-presentation/sop-builder",
+        "productivity-office/artifact-template-legal-memorandum",
+        "productivity-office/artifact-template-strategy-memorandum",
+        "productivity-office/convert-to-doc",
+        "productivity-office/pdf-official",
+        "productivity-office/pdf-processing",
+        "productivity-office/rewrite-vn",
+        "productivity-office/translate-pro-vn-en",
+        "productivity-office/meeting-notes-ai",
+        "finance/pdf-fill-studio"
+      ],
+      "copies": [
+        { "from": "design-uiux/vietnamese-legal-contracts", "to": "vn-legal-contracts/vietnamese-legal-contracts" },
+        { "from": "design-uiux/vietnamese-government-public-service", "to": "vn-legal-contracts/vietnamese-government-public-service" },
+        { "from": "design-uiux/vietnamese-business-comms", "to": "vn-legal-contracts/vietnamese-business-comms" },
+        { "from": "design-uiux/vietnamese-hr-recruitment", "to": "vn-legal-contracts/vietnamese-hr-recruitment" },
+        { "from": "design-uiux/vietnamese-finance-copy", "to": "vn-legal-contracts/vietnamese-finance-copy" },
+        { "from": "design-uiux/vietnamese-real-estate-construction", "to": "vn-legal-contracts/vietnamese-real-estate-construction" },
+        { "from": "business-sales/contract-document", "to": "vn-legal-contracts/contract-document" },
+        { "from": "business-sales/contract-review", "to": "vn-legal-contracts/contract-review" },
+        { "from": "business-sales/contract-compare", "to": "vn-legal-contracts/contract-compare" },
+        { "from": "business-sales/contract-and-proposal-writer", "to": "vn-legal-contracts/contract-and-proposal-writer" },
+        { "from": "business-sales/clause-rewrite", "to": "vn-legal-contracts/clause-rewrite" },
+        { "from": "business-sales/general-counsel-advisor", "to": "vn-legal-contracts/general-counsel-advisor" },
+        { "from": "business-sales/law-source-check", "to": "vn-legal-contracts/law-source-check" },
+        { "from": "slides-presentation/artifact-template-simple-light-mode", "to": "minimal-slides/artifact-template-simple-light-mode" },
+        { "from": "slides-presentation/artifact-template-simple-dark-mode", "to": "minimal-slides/artifact-template-simple-dark-mode" },
+        { "from": "slides-presentation/artifact-template-business-review", "to": "minimal-slides/artifact-template-business-review" },
+        { "from": "slides-presentation/artifact-template-operating-review", "to": "minimal-slides/artifact-template-operating-review" },
+        { "from": "slides-presentation/artifact-template-project-kickoff", "to": "minimal-slides/artifact-template-project-kickoff" },
+        { "from": "slides-presentation/deck-consulting-storyline-deck", "to": "minimal-slides/deck-consulting-storyline-deck" },
+        { "from": "slides-presentation/deck-architectural-project-deck", "to": "minimal-slides/deck-architectural-project-deck" },
+        { "from": "slides-presentation/data-to-slide", "to": "minimal-slides/data-to-slide" },
+        { "from": "slides-presentation/convert-to-slides", "to": "minimal-slides/convert-to-slides" },
+        { "from": "slides-presentation/sop-builder", "to": "minimal-slides/sop-builder" },
+        { "from": "productivity-office/artifact-template-legal-memorandum", "to": "office-docs-pdf/artifact-template-legal-memorandum" },
+        { "from": "productivity-office/artifact-template-strategy-memorandum", "to": "office-docs-pdf/artifact-template-strategy-memorandum" },
+        { "from": "productivity-office/convert-to-doc", "to": "office-docs-pdf/convert-to-doc" },
+        { "from": "productivity-office/pdf-official", "to": "office-docs-pdf/pdf-official" },
+        { "from": "productivity-office/pdf-processing", "to": "office-docs-pdf/pdf-processing" },
+        { "from": "productivity-office/rewrite-vn", "to": "office-docs-pdf/rewrite-vn" },
+        { "from": "productivity-office/translate-pro-vn-en", "to": "office-docs-pdf/translate-pro-vn-en" },
+        { "from": "productivity-office/meeting-notes-ai", "to": "office-docs-pdf/meeting-notes-ai" },
+        { "from": "business-sales/invoice-organizer", "to": "office-docs-pdf/invoice-organizer" },
+        { "from": "finance/pdf-fill-studio", "to": "office-docs-pdf/pdf-fill-studio" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "docling-local": {
+      "type": "local",
+      "localPath": "~/.agents/skills/docling",
+      "repo": "local://agents/skills/docling",
+      "license": "MIT",
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "frontend-slides": {
+      "type": "git",
+      "repo": "https://github.com/zarazhangrui/frontend-slides.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "plugins/frontend-slides/skills/frontend-slides"
+      ],
+      "copies": [
+        { "from": "plugins/frontend-slides/skills/frontend-slides", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "office-automation": {
+      "type": "git",
+      "repo": "https://github.com/tfriedel/claude-office-skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "public/docx",
+        "public/xlsx",
+        "public/pptx",
+        "public/pdf"
+      ],
+      "copies": [
+        { "from": "public", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "officecli": {
+      "type": "git",
+      "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "excludeOfficeBinaries": true,
+      "excludeDirs": [
+        "morph-ppt/reference/styles/bw--brutalist-raw"
+      ],
+      "sparsePaths": [
+        "SKILL.md",
+        "skills/officecli",
+        "skills/officecli-docx",
+        "skills/officecli-xlsx",
+        "skills/officecli-pptx",
+        "skills/officecli-pitch-deck",
+        "skills/officecli-financial-model",
+        "skills/officecli-data-dashboard",
+        "skills/officecli-word-form",
+        "skills/officecli-academic-paper",
+        "skills/morph-ppt"
+      ],
+      "copies": [
+        { "from": "SKILL.md", "to": "ROOT_SKILL.md" },
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "oria-excel": {
+      "type": "git",
+      "repo": "https://github.com/andreworia/claude-excel-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "oria-powerpoint": {
+      "type": "git",
+      "repo": "https://github.com/andreworia/claude-powerpoint-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "powerpoint-rich": {
+      "type": "git",
+      "repo": "https://github.com/Noi1r/powerpoint-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["powerpoint-slides"],
+      "copies": [
+        { "from": "powerpoint-slides", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "vn-docs-nd30": {
+      "type": "git",
+      "repo": "https://github.com/bGiaHuy/vietnamese-docs-style.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "excludeDirs": [
+        ".git",
+        ".github",
+        "docs/images",
+        "evals",
+        "eval_harness",
+        "tests"
+      ],
+      "copies": [
+        { "from": ".", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "vn-law-check": {
+      "type": "git",
+      "repo": "https://github.com/mhfed/vn-law-check.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "plugins/vn-law-check/skills/vn-law-check"
+      ],
+      "copies": [
+        { "from": "plugins/vn-law-check/skills/vn-law-check", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "vn-legal-open": {
+      "type": "git",
+      "repo": "https://github.com/ThomasMoreAI/legal-skills-open.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["vn"],
+      "copies": [
+        { "from": "vn", "to": "." }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "wshobson-pptx": {
+      "type": "git",
+      "repo": "https://github.com/wshobson/agents.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "plugins/pptx-deck-creation/skills",
+        "plugins/business-analytics/skills/kpi-dashboard-design"
+      ],
+      "copies": [
+        { "from": "plugins/pptx-deck-creation/skills", "to": "." },
+        { "from": "plugins/business-analytics/skills/kpi-dashboard-design", "to": "kpi-dashboard-design" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    }
+  },
+  "trackedRuntimes": {
+    "officecli": {
+      "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
+      "branch": "main",
+      "role": "Single-binary Word/Excel/PowerPoint automation engine for AI agents"
+    },
+    "markitdown": {
+      "repo": "https://github.com/microsoft/markitdown.git",
+      "branch": "main",
+      "role": "Microsoft Python converter from Office/PDF files to clean Markdown"
+    },
+    "docling": {
+      "repo": "https://github.com/docling-project/docling.git",
+      "branch": "main",
+      "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows"
+    },
+    "pptxgenjs": {
+      "repo": "https://github.com/gitbrent/PptxGenJS.git",
+      "branch": "master",
+      "role": "JavaScript/TypeScript PowerPoint (.pptx) generator"
+    },
+    "python-docx": {
+      "repo": "https://github.com/python-openxml/python-docx.git",
+      "branch": "master",
+      "role": "Python OpenXML Word (.docx) generator & style builder"
+    },
+    "python-pptx": {
+      "repo": "https://github.com/scanny/python-pptx.git",
+      "branch": "master",
+      "role": "Python OpenXML PowerPoint (.pptx) generator"
+    },
+    "docx-js": {
+      "repo": "https://github.com/dolanmiu/docx.git",
+      "branch": "master",
+      "role": "Declarative JS/TS Word (.docx) builder for Node & Web"
+    },
+    "exceljs": {
+      "repo": "https://github.com/exceljs/exceljs.git",
+      "branch": "master",
+      "role": "Node.js Excel workbook reader/writer with formulas & styling"
+    },
+    "typst": {
+      "repo": "https://github.com/typst/typst.git",
+      "branch": "main",
+      "role": "Fast modern typesetting engine for clean minimalist PDF reports & contracts"
+    },
+    "marp-cli": {
+      "repo": "https://github.com/marp-team/marp-cli.git",
+      "branch": "main",
+      "role": "Markdown-to-PPTX/PDF minimalist presentation compiler"
+    }
+  }
+}

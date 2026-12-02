@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "presets": {
+    "vn-nd30-admin": {
+      "name": "Nghị định 30/2020/NĐ-CP Administrative & Legal",
+      "file": "companions/vn-nghi-dinh-30/SKILL.md",
+      "formatDefault": "docx",
+      "styleNote": "A4 (210x297mm), Lề trái 30mm / Phải 20mm / Trên-Dưới 20mm, Times New Roman Unicode 13-14pt, Justify, 11 thành phần thể thức"
+    },
+    "vn-contract-pack": {
+      "name": "Vietnamese Contract & Statutory Pack",
+      "file": "companions/vn-contracts/SKILL.md",
+      "formatDefault": "docx",
+      "styleNote": "NĐ 30/2020 thể thức + viện dẫn BLDS 2015 / BLLĐ 2019 / LTM 2005 (trần phạt 8%) / NĐ 123 & 70/2025 / Luật BVDLCN 2025"
+    },
+    "excel-vn-model": {
+      "name": "3-Layer Dynamic Excel Financial & HR Model",
+      "file": "companions/excel-vn-standards/SKILL.md",
+      "formatDefault": "xlsx",
+      "styleNote": "Inputs (#0000FF) -> Formulas (#000000) -> Cross-sheet (#008000), định dạng #,##0 ₫, 0 hardcoded totals"
+    },
+    "apple-keynote-dark": {
+      "name": "Apple Keynote Dark Minimalist Deck",
+      "file": "companions/minimal-slide-presets/apple-keynote-dark.md",
+      "formatDefault": "pptx",
+      "styleNote": "16:9 nền #0A0B0E, Bento #14161D viền mảnh 1pt, 1 màu nhấn #0A84FF, tối đa 35-45 từ/slide"
+    },
+    "swiss-editorial-deck": {
+      "name": "Swiss Editorial Warm Paper Deck",
+      "file": "companions/minimal-slide-presets/swiss-editorial-deck.md",
+      "formatDefault": "pptx",
+      "styleNote": "16:9 nền giấy ấm #FAF9F6, lưới 12 cột, thẻ #FFFFFF viền 0.75pt #E5E2DC, khoảng trắng >= 30%"
+    },
+    "consulting-scqa-clean": {
+      "name": "Consulting SCQA Board Deck",
+      "file": "companions/minimal-slide-presets/consulting-scqa-clean.md",
+      "formatDefault": "pptx",
+      "styleNote": "16:9 nền #FFFFFF, Action Title kết luận, Tracker góc phải, biểu đồ sạch bỏ gridline thừa"
+    },
+    "tahoe-glass-product-deck": {
+      "name": "Tahoe Glass Product Bento Deck",
+      "file": "companions/minimal-slide-presets/tahoe-glass-product-deck.md",
+      "formatDefault": "pptx",
+      "styleNote": "16:9 Bento bo góc 16px tinh gọn, phù hợp cả PPTX lẫn HTML interactive slides"
+    },
+    "mono-architectural-deck": {
+      "name": "Mono Architectural Proposal Deck",
+      "file": "companions/minimal-slide-presets/mono-architectural-deck.md",
+      "formatDefault": "pptx",
+      "styleNote": "Đơn sắc đen/trắng/xám đá (#FFFFFF / #18181B), sơ đồ vuông góc 90°, nhãn Monospace"
+    }
+  },
+  "archetypes": [
+    {
+      "id": "vn-cong-van-nd30",
+      "title": "Công văn / Thông báo hành chính chuẩn NĐ 30/2020/NĐ-CP",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-nd30-admin",
+      "keywords": [
+        "cong van", "thong bao", "hanh chinh", "nghi dinh 30", "nd30", "quoc hieu", "tieu ngu",
+        "the thuc", "giay gioi thieu", "giay moi", "van ban nha nuoc", "van ban hanh chinh"
+      ],
+      "templateRefs": [
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/vn-docs-nd30/SKILL.md",
+        "engines/anthropic-office/docx/SKILL.md"
+      ],
+      "rules": [
+        "Bắt buộc Times New Roman Unicode, A4, lề trái 30-35mm, phải 15-20mm, trên/dưới 20-25mm",
+        "Dưới Tiêu ngữ có đường kẻ ngang đúng bằng độ dài dòng; Công văn ghi V/v dưới Số/Ký hiệu",
+        "Không hiển thị số trang ở trang 1; giữ khối chữ ký cùng ít nhất 2 dòng nội dung cuối"
+      ]
+    },
+    {
+      "id": "vn-quyet-dinh-to-trinh",
+      "title": "Quyết định / Tờ trình / Báo cáo / Biên bản NĐ 30",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-nd30-admin",
+      "keywords": [
+        "quyet dinh", "to trinh", "bao cao", "ke hoach", "bien ban cuoc hop", "quy che",
+        "bo nhiem", "khen thuong", "de xuat", "chu truong"
+      ],
+      "templateRefs": [
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/vn-docs-nd30/SKILL.md",
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-government-public-service/SKILL.md",
+        "engines/anthropic-office/docx/SKILL.md"
+      ],
+      "rules": [
+        "Ghi đúng ký hiệu viết tắt Phụ lục III (QĐ, TTr, BC, BB, KH, QC)",
+        "Quyền hạn ký (TM. / KT. / TL. / TUQ.) viết IN HOA, đứng, đậm",
+        "Kiểm tra viết hoa danh từ riêng & chức danh theo Phụ lục II NĐ 30"
+      ]
+    },
+    {
+      "id": "vn-hop-dong-lao-dong",
+      "title": "Hợp đồng Lao động (BLLĐ 2019 & TT 10/2020)",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "hop dong lao dong", "hdld", "nhan su", "thu viec", "tuyen dung", "luong",
+        "bhxh", "bo luat lao dong", "nhân viên", "employment contract"
+      ],
+      "templateRefs": [
+        "companions/vn-contracts/templates/hop-dong-lao-dong.md",
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-hr-recruitment/SKILL.md",
+        "engines/vn-docs-nd30/SKILL.md"
+      ],
+      "rules": [
+        "Không dùng hợp đồng mùa vụ dưới 12 tháng (BLLĐ 2019 chỉ còn XĐTH <= 36 tháng & Không XĐTH)",
+        "Lương thử việc tối thiểu 85% lương chính thức; ghi rõ kỳ trả lương và trích đóng BHXH/TNCN",
+        "Bổ sung điều khoản bảo mật & dữ liệu cá nhân theo NĐ 13/2023 & Luật BVDLCN 2025"
+      ]
+    },
+    {
+      "id": "vn-hop-dong-dich-vu",
+      "title": "Hợp đồng Cung cấp Dịch vụ B2B (BLDS 2015 & LTM 2005)",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "hop dong dich vu", "hddv", "b2b", "thau phu", "tu van", "thiet ke", "phan mem",
+        "marketing", "van hanh", "service agreement", "hop dong", "mau hop dong", "soan hop dong"
+      ],
+      "templateRefs": [
+        "companions/vn-contracts/templates/hop-dong-dich-vu-b2b.md",
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-legal-contracts/SKILL.md",
+        "engines/dnd-office-vn/vn-legal-contracts/contract-and-proposal-writer/SKILL.md",
+        "engines/anthropic-office/docx/SKILL.md"
+      ],
+      "rules": [
+        "Phạt vi phạm hợp đồng thương mại tối đa 8% giá trị phần nghĩa vụ bị vi phạm (Điều 301 LTM 2005)",
+        "Quy định rõ hạn nghiệm thu mặc định (vd: 05 ngày làm việc) và hồ sơ xuất HĐĐT theo NĐ 70/2025",
+        "Ghi rõ sở hữu trí tuệ sản phẩm bàn giao và giới hạn trách nhiệm bồi thường"
+      ]
+    },
+    {
+      "id": "vn-hop-dong-mua-ban",
+      "title": "Hợp đồng Mua bán Hàng hóa & Thiết bị",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "hop dong mua ban", "hdmb", "hang hoa", "thiet bi", "vat tu", "giao nhan",
+        "hoa don gtgt", "bao hanh", "nha cung cap", "sales contract"
+      ],
+      "templateRefs": [
+        "companions/vn-contracts/templates/hop-dong-mua-ban-hang-hoa.md",
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-legal-contracts/SKILL.md",
+        "engines/anthropic-office/docx/SKILL.md"
+      ],
+      "rules": [
+        "Bảng quy cách hàng hóa ghi rõ ĐVT, số lượng, đơn giá, thuế suất VAT (8%/10%) và tổng bằng chữ",
+        "Xác định thời điểm chuyển giao rủi ro và bộ chứng từ CO/CQ, Hóa đơn điện tử",
+        "Mức phạt chậm giao không vượt trần 8% Điều 301 Luật Thương mại 2005"
+      ]
+    },
+    {
+      "id": "vn-hop-dong-thue",
+      "title": "Hợp đồng Thuê nhà / Văn phòng / Mặt bằng",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "thue nha", "thue mat bang", "thue van phong", "dat coc", "cho thue", "bat dong san",
+        "lease", "rental contract"
+      ],
+      "templateRefs": [
+        "companions/vn-contracts/templates/hop-dong-thue-nha-mat-bang.md",
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-real-estate-construction/SKILL.md",
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-legal-contracts/SKILL.md"
+      ],
+      "rules": [
+        "Ghi rõ căn cứ Luật Nhà ở 27/2023 hoặc Luật KDBĐS 29/2023 và số Giấy chứng nhận QSDĐ",
+        "Quy định minh bạch bên chịu thuế TNCN/GTGT cho thuê tài sản và điều kiện hoàn trả tiền cọc",
+        "Đính kèm Biên bản bàn giao hiện trạng & danh mục thiết bị"
+      ]
+    },
+    {
+      "id": "vn-nda-bao-mat",
+      "title": "Thỏa thuận Bảo mật Thông tin (NDA)",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "nda", "bao mat", "confidential", "bi mat kinh doanh", "du lieu ca nhan", "dpa"
+      ],
+      "templateRefs": [
+        "companions/vn-contracts/templates/thoa-thuan-bao-mat-nda.md",
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/vn-law-check/SKILL.md",
+        "engines/vn-legal-open/INDEX.md"
+      ],
+      "rules": [
+        "Nêu rõ phạm vi thông tin mật, 4 trường hợp loại trừ chuẩn pháp lý và nghĩa vụ hoàn trả/hủy dữ liệu",
+        "Bổ sung điều khoản tuân thủ NĐ 13/2023/NĐ-CP & Luật BVDLCN 91/2025/QH15",
+        "Quy định thời hạn bảo mật sau chấm dứt hợp tác (3-5 năm)"
+      ]
+    },
+    {
+      "id": "vn-bien-ban-nghiem-thu",
+      "title": "Biên bản Nghiệm thu, Bàn giao & Thanh lý Hợp đồng",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "nghiem thu", "thanh ly", "ban giao", "bbnt", "cong no", "quyet toan"
+      ],
+      "templateRefs": [
+        "companions/vn-contracts/templates/bien-ban-nghiem-thu-thanh-ly.md",
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/vietnamese-legal-contracts/SKILL.md",
+        "engines/vn-docs-nd30/SKILL.md"
+      ],
+      "rules": [
+        "Dẫn chiếu đúng số & ngày Hợp đồng gốc cùng bảng đối chiếu khối lượng theo HĐ vs thực tế",
+        "Chốt số tiền đã tạm ứng, số tiền còn phải thanh toán, và thời hạn xuất HĐĐT",
+        "Khẳng định thanh lý nghĩa vụ công nợ sau khi hoàn tất thanh toán (giữ lại bảo hành/bảo mật)"
+      ]
+    },
+    {
+      "id": "vn-contract-review-audit",
+      "title": "Rà soát Pháp lý & Sửa Điều khoản Hợp đồng (Red-Flag Review)",
+      "formats": ["docx", "pdf"],
+      "primaryPreset": "vn-contract-pack",
+      "keywords": [
+        "ra soat", "kiem tra hop dong", "review hop dong", "ra soat dieu khoan", "dieu khoan",
+        "rui ro", "phap ly", "sua dieu khoan", "redline", "audit", "privacy policy",
+        "website compliance", "luat viet nam"
+      ],
+      "templateRefs": [
+        "companions/vn-contracts/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/vn-legal-contracts/contract-review/SKILL.md",
+        "engines/dnd-office-vn/vn-legal-contracts/clause-rewrite/SKILL.md",
+        "engines/vn-law-check/SKILL.md"
+      ],
+      "rules": [
+        "Phân loại rủi ro thành Đỏ (Bắt buộc sửa trước khi ký), Vàng (Nên đàm phán), Xanh (Đạt chuẩn)",
+        "Đối chiếu trực tiếp trần phạt 8%, thẩm quyền đại diện, thời hạn nghiệm thu & BVDLCN 2025",
+        "Cung cấp câu chữ sửa trực tiếp (splicable redline) cho từng điều khoản yếu"
+      ]
+    },
+    {
+      "id": "excel-financial-model",
+      "title": "Excel Tài chính, Dòng tiền (Cashflow), P&L & DCF",
+      "formats": ["xlsx"],
+      "primaryPreset": "excel-vn-model",
+      "keywords": [
+        "excel", "xlsx", "dong tien", "cashflow", "tai chinh", "p&l", "bao cao tai chinh",
+        "dcf", "financial model", "du toan", "ngan sach", "bang tinh", "loi nhuan", "chi phi"
+      ],
+      "templateRefs": [
+        "companions/excel-vn-standards/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/oria-excel/INDEX.md",
+        "engines/anthropic-office/xlsx/SKILL.md",
+        "engines/officecli/officecli-financial-model/SKILL.md"
+      ],
+      "rules": [
+        "100% công thức động (SUM, SUMIFS, XLOOKUP) — cấm tuyệt đối gõ số cứng vào ô tổng/lợi nhuận",
+        "Tách 3 lớp màu: Inputs (#0000FF), Công thức (#000000), Link sheet khác (#008000)",
+        "Chạy LibreOffice/formula audit bảo đảm 0 lỗi #REF!/#DIV/0!/#VALUE!/#NAME?"
+      ]
+    },
+    {
+      "id": "excel-payroll-hr-vn",
+      "title": "Excel Bảng lương, Chấm công, BHXH & Thuế TNCN",
+      "formats": ["xlsx"],
+      "primaryPreset": "excel-vn-model",
+      "keywords": [
+        "bang luong", "cham cong", "tinh luong", "payroll", "thue tncn", "giam tru gia canh",
+        "kpi", "hoa hong", "bhxh", "bhyt", "bhtn"
+      ],
+      "templateRefs": [
+        "companions/excel-vn-standards/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/anthropic-office/xlsx/SKILL.md",
+        "engines/oria-excel/inputs-calcs-outputs-design/SKILL.md"
+      ],
+      "rules": [
+        "Tập trung toàn bộ tỷ lệ BHXH/BHYT/BHTN và mức giảm trừ gia cảnh vào sheet Inputs",
+        "Định dạng VND #,##0 \"₫\" và ngày dd/mm/yyyy; khóa tiêu đề (freeze panes) để dễ đối soát",
+        "Không để lộ công thức chia 0 khi số ngày công bằng 0 (bọc IFERROR/IF)"
+      ]
+    },
+    {
+      "id": "excel-ops-dashboard",
+      "title": "Excel Quản lý Kho, Đơn hàng, Công nợ & Dashboard KPI",
+      "formats": ["xlsx"],
+      "primaryPreset": "excel-vn-model",
+      "keywords": [
+        "quan ly kho", "don hang", "cong no", "ton kho", "nhap xuat", "pivot", "kpi excel",
+        "theo doi doanh thu", "crm excel"
+      ],
+      "templateRefs": [
+        "companions/excel-vn-standards/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/oria-excel/pivot-table-builder/SKILL.md",
+        "engines/officecli/officecli-data-dashboard/SKILL.md",
+        "engines/wshobson-pptx/kpi-dashboard-design/SKILL.md"
+      ],
+      "rules": [
+        "Chuẩn hóa 1 bảng Data phẳng (raw ledger) không trộn ô (no merged cells trong vùng data)",
+        "Sheet Summary/Dashboard dùng SUMIFS/COUNTIFS tự động tổng hợp theo tháng & trạng thái",
+        "Cài sẵn Print Area A4 ngang để in báo cáo ngay"
+      ]
+    },
+    {
+      "id": "ppt-apple-keynote",
+      "title": "PowerPoint / Slide Tối Giản Kiểu Apple Keynote & Bento",
+      "formats": ["pptx", "html"],
+      "primaryPreset": "apple-keynote-dark",
+      "keywords": [
+        "powerpoint", "pptx", "slide", "slides", "keynote", "toi gian", "minimal", "apple",
+        "dep", "hien dai", "pitch deck", "gioi thieu san pham", "thuyet trinh"
+      ],
+      "templateRefs": [
+        "companions/minimal-slide-presets/apple-keynote-dark.md",
+        "companions/minimal-slide-presets/tahoe-glass-product-deck.md"
+      ],
+      "engineRefs": [
+        "engines/officecli/officecli-pptx/SKILL.md",
+        "engines/anthropic-office/pptx/SKILL.md",
+        "engines/frontend-slides/SKILL.md"
+      ],
+      "rules": [
+        "1 slide = 1 thông điệp; tối đa 35-45 từ và >= 30% khoảng trắng",
+        "Tối đa 1 màu nhấn (#0A84FF hoặc đơn sắc); cấm clipart 3D, gradient cầu vồng & đổ bóng nặng",
+        "Render ra PDF + ảnh PNG qua LibreOffice để kiểm tra dấu tiếng Việt và căn lề từng slide"
+      ]
+    },
+    {
+      "id": "ppt-consulting-board",
+      "title": "PowerPoint Báo cáo Ban Giám Đốc / Chiến lược / Tài chính (SCQA)",
+      "formats": ["pptx"],
+      "primaryPreset": "consulting-scqa-clean",
+      "keywords": [
+        "bao cao quy", "ban giam doc", "board deck", "chien luoc", "kinh doanh", "consulting",
+        "mckinsey", "business review", "tong ket", "ke hoach nam"
+      ],
+      "templateRefs": [
+        "companions/minimal-slide-presets/consulting-scqa-clean.md",
+        "companions/minimal-slide-presets/swiss-editorial-deck.md"
+      ],
+      "engineRefs": [
+        "engines/oria-powerpoint/INDEX.md",
+        "engines/wshobson-pptx/INDEX.md",
+        "engines/dnd-office-vn/minimal-slides/artifact-template-business-review/SKILL.md"
+      ],
+      "rules": [
+        "Action Title ở mỗi slide phải là câu kết luận hoàn chỉnh (không đặt tiêu đề chung chung)",
+        "Biểu đồ gắn nhãn số trực tiếp trên cột/đường, bỏ lưới kẻ ngang & chú thích thừa",
+        "Luôn có footnote nguồn dữ liệu ở chân slide"
+      ]
+    },
+    {
+      "id": "ppt-product-pitch",
+      "title": "Slide Proposal B2B / Kiến trúc / Hồ sơ năng lực (Swiss / Mono)",
+      "formats": ["pptx", "html"],
+      "primaryPreset": "swiss-editorial-deck",
+      "keywords": [
+        "proposal", "ho so nang luc", "dau thau", "kien truc", "dao tao", "noi bo",
+        "swiss", "editorial", "html slide", "web slide"
+      ],
+      "templateRefs": [
+        "companions/minimal-slide-presets/swiss-editorial-deck.md",
+        "companions/minimal-slide-presets/mono-architectural-deck.md"
+      ],
+      "engineRefs": [
+        "engines/dnd-office-vn/minimal-slides/artifact-template-simple-light-mode/SKILL.md",
+        "engines/frontend-slides/SKILL.md",
+        "engines/powerpoint-rich/SKILL.md"
+      ],
+      "rules": [
+        "Dùng nền giấy ấm #FAF9F6 hoặc đơn sắc #FFFFFF với lưới 12 cột & đường kẻ mảnh 0.75pt",
+        "Timeline & sơ đồ khối nối vuông góc 90°, nhãn bước dùng monospace",
+        "Nếu cần thuyết trình trực tiếp trên trình duyệt, xuất HTML 1-file qua frontend-slides"
+      ]
+    },
+    {
+      "id": "pdf-ocr-convert-fill",
+      "title": "PDF Parsing, Điền biểu mẫu, Tách ghép & Chuyển đổi Markdown/Word",
+      "formats": ["pdf", "docx"],
+      "primaryPreset": "vn-nd30-admin",
+      "keywords": [
+        "pdf", "ocr", "docling", "trich xuat", "dien form", "chuyen doi", "scan", "bieu mau"
+      ],
+      "templateRefs": [
+        "companions/vn-nghi-dinh-30/SKILL.md"
+      ],
+      "engineRefs": [
+        "engines/docling-local/SKILL.md",
+        "engines/anthropic-office/pdf/SKILL.md",
+        "engines/dnd-office-vn/office-docs-pdf/pdf-fill-studio/SKILL.md"
+      ],
+      "rules": [
+        "Ưu tiên Docling để trích xuất bảng phức tạp và cấu trúc nhiều cột từ PDF sang Markdown/JSON",
+        "Khi điền biểu mẫu PDF tiếng Việt, nhúng font Unicode đầy đủ để không mất dấu",
+        "Render kiểm tra trang kết quả trước khi bàn giao"
+      ]
+    }
+  ]
+}
