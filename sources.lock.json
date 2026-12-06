@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T01:50:54.260Z",
+  "updatedAt": "2026-12-06T07:47:11.976Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -8,8 +8,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
-      "commitDate": "2026-11-30T06:14:50+01:00",
+      "sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "commitDate": "2026-12-03T06:15:42+01:00",
       "fileCount": 304
     },
     "anthropic-office": {
@@ -18,8 +18,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
-      "commitDate": "2026-12-01T18:11:23-05:00",
+      "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commitDate": "2026-12-04T09:28:56-08:00",
       "fileCount": 204
     },
     "claude-office-pro": {
@@ -57,7 +57,7 @@
       "repo": "local://agents/skills/docling",
       "license": "MIT",
       "entrySkill": "SKILL.md",
-      "version": "local-2026-12-02",
+      "version": "local-2026-12-06",
       "fileCount": 7
     },
     "ecc-office-pack": {
@@ -156,9 +156,9 @@
       "license": "NOASSERTION",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "5e0d46ab01ae7142ca70210d5937043bdf9aaaf8",
-      "commitDate": "2026-11-27T17:33:29+07:00",
-      "fileCount": 92
+      "sha": "9285c91d0370d0defb3f7f210aa8d9e97992545e",
+      "commitDate": "2026-12-02T22:32:25+07:00",
+      "fileCount": 94
     },
     "vn-law-check": {
       "type": "git",
@@ -166,9 +166,9 @@
       "license": "NOASSERTION",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "eb28d477596013872a12f40c7c55b8ed4807ac84",
-      "commitDate": "2026-11-25T11:21:25+07:00",
-      "fileCount": 22
+      "sha": "9aebaac37035aafdc22b5788b08fb396239b1c4a",
+      "commitDate": "2026-12-03T19:11:57+07:00",
+      "fileCount": 23
     },
     "vn-legal-open": {
       "type": "git",
@@ -186,8 +186,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c96b5f6552dba32e4492307493ee613581430715",
-      "commitDate": "2026-11-24T09:32:25-05:00",
+      "sha": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "commitDate": "2026-12-02T09:59:18-05:00",
       "fileCount": 19
     }
   },
@@ -196,13 +196,13 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "d84605b945259fc142368224ec0832a4cb8e9a77"
+      "sha": "a0bd0155522ad8d058d78a642f65b7fb4335a652"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "8fed97ef529a6e467fc23cf07d41c07f15823df7"
+      "sha": "9b02c6f0a994163eee602ff79a8458a9530f4100"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
@@ -220,7 +220,7 @@
       "repo": "https://github.com/microsoft/markitdown.git",
       "branch": "main",
       "role": "Microsoft Python converter from Office/PDF files to clean Markdown",
-      "sha": "34539c81911751f5118891b4b7958411f7ff2b9a"
+      "sha": "06dd724d5ea980f03a25de87a02f5d25c68addd3"
     },
     "marp-cli": {
       "repo": "https://github.com/marp-team/marp-cli.git",
@@ -262,7 +262,7 @@
       "repo": "https://github.com/typst/typst.git",
       "branch": "main",
       "role": "Fast modern typesetting engine for clean minimalist PDF reports & contracts",
-      "sha": "4c81d157b91ecdd87280e2314bf8db9d29e2d91f"
+      "sha": "695ff9bbe3b5f24a28e57d147338c1cfc6f967b2"
     }
   }
 }
