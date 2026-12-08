@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:39:41.057Z",
+  "updatedAt": "2026-12-08T16:13:22.552Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -106,8 +106,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "4220c0bdfa3d90a11756cdf3c7facd33d5598ec1",
-      "commitDate": "2026-12-07T15:52:07+08:00",
+      "sha": "95b66e3392a33ec6150cbb2a18b2efaa99cabf76",
+      "commitDate": "2026-12-08T16:24:06+08:00",
       "fileCount": 93
     },
     "oria-excel": {
@@ -186,8 +186,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-      "commitDate": "2026-12-02T09:59:18-05:00",
+      "sha": "9d52e668604840a521880eca430e4a6f1cf7b0e3",
+      "commitDate": "2026-12-08T11:04:48-05:00",
       "fileCount": 19
     }
   },
@@ -196,7 +196,7 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "dd1a6ec60074bfedc70b6abf484896bcfc1ae85d"
+      "sha": "84b2d2ecf832e45a16287fbaf7b6f1772b435fb6"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
@@ -232,7 +232,7 @@
       "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
       "branch": "main",
       "role": "Single-binary Word/Excel/PowerPoint automation engine for AI agents",
-      "sha": "4220c0bdfa3d90a11756cdf3c7facd33d5598ec1"
+      "sha": "95b66e3392a33ec6150cbb2a18b2efaa99cabf76"
     },
     "pptxgenjs": {
       "repo": "https://github.com/gitbrent/PptxGenJS.git",
