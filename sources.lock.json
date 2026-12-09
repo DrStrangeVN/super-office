@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T01:31:29.184Z",
+  "updatedAt": "2026-12-09T18:42:15.860Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -166,8 +166,8 @@
       "license": "NOASSERTION",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "9aebaac37035aafdc22b5788b08fb396239b1c4a",
-      "commitDate": "2026-12-03T19:11:57+07:00",
+      "sha": "b0ae3920f7e7922bee479cb7e1bb88fa40c4171d",
+      "commitDate": "2026-12-09T17:28:39+07:00",
       "fileCount": 23
     },
     "vn-legal-open": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "6967150595bb60d67bbca17c5bce398049c23f1f"
+      "sha": "2e82b1c6aab278082210611e7ce1dbdf6429c854"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
@@ -262,7 +262,7 @@
       "repo": "https://github.com/typst/typst.git",
       "branch": "main",
       "role": "Fast modern typesetting engine for clean minimalist PDF reports & contracts",
-      "sha": "6415fd743fd4daa85c4edf07106a30aaebc944bf"
+      "sha": "dadf1c6045842d44f7b7244ca9bb36f49d406afd"
     }
   }
 }
