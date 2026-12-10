@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T18:42:15.860Z",
+  "updatedAt": "2026-12-10T20:34:55.021Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -196,7 +196,7 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "2e82b1c6aab278082210611e7ce1dbdf6429c854"
+      "sha": "b7d528cc60cfd43866ffe592d7de0eb7e258e50d"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
