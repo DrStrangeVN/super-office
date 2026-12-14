@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T19:43:51.968Z",
+  "updatedAt": "2026-12-14T21:58:13.496Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
-      "commitDate": "2026-11-19T20:13:45-05:00",
+      "sha": "a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad",
+      "commitDate": "2026-12-14T13:05:52-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -106,8 +106,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "95b66e3392a33ec6150cbb2a18b2efaa99cabf76",
-      "commitDate": "2026-12-08T16:24:06+08:00",
+      "sha": "b7f745c47e596795ca699e083dc23a43eed23c88",
+      "commitDate": "2026-12-15T00:30:04+08:00",
       "fileCount": 93
     },
     "oria-excel": {
@@ -146,8 +146,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "78f793969eca9611990bcf3c2daa8893812ea0e8",
-      "commitDate": "2026-12-13T12:31:49Z",
+      "sha": "9e4e4dd315093abcd3067f409146c758b7712bba",
+      "commitDate": "2026-12-14T15:42:55+09:00",
       "fileCount": 56
     },
     "vn-docs-nd30": {
@@ -166,8 +166,8 @@
       "license": "NOASSERTION",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "b0ae3920f7e7922bee479cb7e1bb88fa40c4171d",
-      "commitDate": "2026-12-09T17:28:39+07:00",
+      "sha": "6a8d2093f6cce8b190a1142bb32b5221e3318227",
+      "commitDate": "2026-12-14T15:47:14+07:00",
       "fileCount": 23
     },
     "vn-legal-open": {
@@ -186,8 +186,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-      "commitDate": "2026-12-12T10:42:04-05:00",
+      "sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "commitDate": "2026-12-14T12:34:46-05:00",
       "fileCount": 19
     }
   },
@@ -196,7 +196,7 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "8020a63ab69d73335a8f2d50ff5a58f24eca3fb4"
+      "sha": "180f9de72daf20f7c5d04a336f8dc7438d3f6910"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
@@ -220,7 +220,7 @@
       "repo": "https://github.com/microsoft/markitdown.git",
       "branch": "main",
       "role": "Microsoft Python converter from Office/PDF files to clean Markdown",
-      "sha": "06dd724d5ea980f03a25de87a02f5d25c68addd3"
+      "sha": "3ad018d01cdd2227f8e0942c18b199df547503b5"
     },
     "marp-cli": {
       "repo": "https://github.com/marp-team/marp-cli.git",
@@ -232,7 +232,7 @@
       "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
       "branch": "main",
       "role": "Single-binary Word/Excel/PowerPoint automation engine for AI agents",
-      "sha": "95b66e3392a33ec6150cbb2a18b2efaa99cabf76"
+      "sha": "b7f745c47e596795ca699e083dc23a43eed23c88"
     },
     "pptxgenjs": {
       "repo": "https://github.com/gitbrent/PptxGenJS.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/slidevjs/slidev.git",
       "branch": "main",
       "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos",
-      "sha": "78f793969eca9611990bcf3c2daa8893812ea0e8"
+      "sha": "9e4e4dd315093abcd3067f409146c758b7712bba"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",
