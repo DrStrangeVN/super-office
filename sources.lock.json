@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T21:58:13.496Z",
+  "updatedAt": "2026-12-16T00:55:32.622Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad",
-      "commitDate": "2026-12-14T13:05:52-05:00",
+      "sha": "bf100d562a6643406a67a0ec3c63a6b68058112f",
+      "commitDate": "2026-12-15T15:34:03-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -86,8 +86,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
-      "commitDate": "2026-11-24T16:29:50-05:00",
+      "sha": "a03c82b813732736e64d62910fd98f48b01a40c7",
+      "commitDate": "2026-12-15T10:23:19-05:00",
       "fileCount": 21
     },
     "office-automation": {
@@ -146,8 +146,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "9e4e4dd315093abcd3067f409146c758b7712bba",
-      "commitDate": "2026-12-14T15:42:55+09:00",
+      "sha": "032fed06322ff606bedba24fcfdfd5ea49cda6d4",
+      "commitDate": "2026-12-16T09:33:26+09:00",
       "fileCount": 56
     },
     "vn-docs-nd30": {
@@ -196,13 +196,13 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "180f9de72daf20f7c5d04a336f8dc7438d3f6910"
+      "sha": "bae625a44b343d929b9a1e72c1a9007482c6d1fd"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "9b02c6f0a994163eee602ff79a8458a9530f4100"
+      "sha": "32cda45ec68f1c7449d4ed75305ef94a05012c23"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
@@ -214,7 +214,7 @@
       "repo": "https://github.com/googleworkspace/cli.git",
       "branch": "main",
       "role": "Official CLI for Google Docs, Sheets, Slides, Drive, Gmail & Calendar",
-      "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce"
+      "sha": "a03c82b813732736e64d62910fd98f48b01a40c7"
     },
     "markitdown": {
       "repo": "https://github.com/microsoft/markitdown.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/slidevjs/slidev.git",
       "branch": "main",
       "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos",
-      "sha": "9e4e4dd315093abcd3067f409146c758b7712bba"
+      "sha": "032fed06322ff606bedba24fcfdfd5ea49cda6d4"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",
