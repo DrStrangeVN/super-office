@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:48:01.139Z",
+  "updatedAt": "2026-12-17T11:26:48.310Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "bf100d562a6643406a67a0ec3c63a6b68058112f",
-      "commitDate": "2026-12-15T15:34:03-05:00",
+      "sha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
+      "commitDate": "2026-12-17T04:53:14-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -146,8 +146,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "8bb885be1aa46f4f8ed0cae790d325f17d3008f9",
-      "commitDate": "2026-12-16T12:21:11+09:00",
+      "sha": "5bbb54da59e6729da04a6e79632f45840879ee9b",
+      "commitDate": "2026-12-17T10:52:25+09:00",
       "fileCount": 56
     },
     "vn-docs-nd30": {
@@ -256,7 +256,7 @@
       "repo": "https://github.com/slidevjs/slidev.git",
       "branch": "main",
       "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos",
-      "sha": "8bb885be1aa46f4f8ed0cae790d325f17d3008f9"
+      "sha": "5bbb54da59e6729da04a6e79632f45840879ee9b"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",
