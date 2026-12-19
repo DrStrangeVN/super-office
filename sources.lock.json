@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T10:56:16.847Z",
+  "updatedAt": "2026-12-19T01:34:37.638Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "f3df94ab4028b80b0dd9a6414c2e04c894fc23e4",
-      "commitDate": "2026-12-18T05:10:21-05:00",
+      "sha": "5c9d7b2f71b99dfc99c86f7a1cca25ac32156ff9",
+      "commitDate": "2026-12-18T12:00:37-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -202,7 +202,7 @@
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "7185c0bbdd76c1e58d125733a635013ae0766dfc"
+      "sha": "5d335a9d90746cbf1431e6546914595641a9eac0"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
