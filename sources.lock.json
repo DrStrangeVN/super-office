@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:32:12.459Z",
+  "updatedAt": "2026-12-21T12:35:27.451Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "58749dcbb288910eafe63fe521fe4180beb05596",
-      "commitDate": "2026-12-20T10:03:28-05:00",
+      "sha": "6dbeeef5bfb97ecfca22fd1b4f3653cf6945af12",
+      "commitDate": "2026-12-21T04:30:02-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -146,8 +146,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d4f424fa62694a1e6f4156a68e0db55ec0b46010",
-      "commitDate": "2026-12-21T01:19:44Z",
+      "sha": "d6246eaf5087668cffa4756c9efa723a64fe4e96",
+      "commitDate": "2026-12-21T13:08:38+09:00",
       "fileCount": 56
     },
     "vn-docs-nd30": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "f3fc4a6b0b9ee10b50decbf555454975cfb5cb8f"
+      "sha": "21103b7cee765d54e070a1d04af859c0f9337330"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
@@ -256,13 +256,13 @@
       "repo": "https://github.com/slidevjs/slidev.git",
       "branch": "main",
       "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos",
-      "sha": "d4f424fa62694a1e6f4156a68e0db55ec0b46010"
+      "sha": "d6246eaf5087668cffa4756c9efa723a64fe4e96"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",
       "branch": "main",
       "role": "Fast modern typesetting engine for clean minimalist PDF reports & contracts",
-      "sha": "1ffc6e8d369f3f5f3859227029fcd94ad6e23d5d"
+      "sha": "59e970f1b58ee84bc3d8a5b06512d05df911bafc"
     }
   }
 }
