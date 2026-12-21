@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:35:47.423Z",
+  "updatedAt": "2026-12-21T01:32:12.459Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
-      "commitDate": "2026-12-19T05:14:38-05:00",
+      "sha": "58749dcbb288910eafe63fe521fe4180beb05596",
+      "commitDate": "2026-12-20T10:03:28-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -146,8 +146,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "5bbb54da59e6729da04a6e79632f45840879ee9b",
-      "commitDate": "2026-12-17T10:52:25+09:00",
+      "sha": "d4f424fa62694a1e6f4156a68e0db55ec0b46010",
+      "commitDate": "2026-12-21T01:19:44Z",
       "fileCount": 56
     },
     "vn-docs-nd30": {
@@ -202,7 +202,7 @@
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "e4d1d97d3363b7e47cc2bf0980b49f2117ef0dcd"
+      "sha": "cafb1174a8d39760f2a8e2941616e913fcb51e88"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
@@ -256,13 +256,13 @@
       "repo": "https://github.com/slidevjs/slidev.git",
       "branch": "main",
       "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos",
-      "sha": "5bbb54da59e6729da04a6e79632f45840879ee9b"
+      "sha": "d4f424fa62694a1e6f4156a68e0db55ec0b46010"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",
       "branch": "main",
       "role": "Fast modern typesetting engine for clean minimalist PDF reports & contracts",
-      "sha": "1af45c6794f447ea298468aaf4fe651997987d3d"
+      "sha": "1ffc6e8d369f3f5f3859227029fcd94ad6e23d5d"
     }
   }
 }
