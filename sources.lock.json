@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:25:20.798Z",
+  "updatedAt": "2026-12-23T11:59:35.837Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -18,8 +18,8 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "commitDate": "2026-12-04T09:28:56-08:00",
+      "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "commitDate": "2026-12-22T19:49:57Z",
       "fileCount": 204
     },
     "claude-office-pro": {
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
-      "commitDate": "2026-12-22T06:17:20-05:00",
+      "sha": "c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2",
+      "commitDate": "2026-12-23T06:57:01-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -106,8 +106,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "763be39f673cb5bcb9613a1b8ec4663c4c356c70",
-      "commitDate": "2026-12-22T12:29:11+08:00",
+      "sha": "4bfa1314e5afd92befc2e3f7e6f8a14ffbb51c22",
+      "commitDate": "2026-12-22T21:34:43+08:00",
       "fileCount": 93
     },
     "oria-excel": {
@@ -186,8 +186,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-      "commitDate": "2026-12-21T15:42:08-05:00",
+      "sha": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+      "commitDate": "2026-12-22T17:28:21-05:00",
       "fileCount": 19
     }
   },
@@ -202,7 +202,7 @@
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "281b154e100667b7d050f5e645a2f15ec5219057"
+      "sha": "c0b2002ab5fcab1215221615a9d7288e84a1cc0a"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
@@ -232,7 +232,7 @@
       "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
       "branch": "main",
       "role": "Single-binary Word/Excel/PowerPoint automation engine for AI agents",
-      "sha": "763be39f673cb5bcb9613a1b8ec4663c4c356c70"
+      "sha": "4bfa1314e5afd92befc2e3f7e6f8a14ffbb51c22"
     },
     "pptxgenjs": {
       "repo": "https://github.com/gitbrent/PptxGenJS.git",
