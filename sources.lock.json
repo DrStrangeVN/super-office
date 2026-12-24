@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T11:59:35.837Z",
+  "updatedAt": "2026-12-24T12:07:20.333Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2",
-      "commitDate": "2026-12-23T06:57:01-05:00",
+      "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "commitDate": "2026-12-23T07:51:01-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -186,8 +186,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-      "commitDate": "2026-12-22T17:28:21-05:00",
+      "sha": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+      "commitDate": "2026-12-23T21:49:26-05:00",
       "fileCount": 19
     }
   },
@@ -196,13 +196,13 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "090c784658c79ca9caaab66fc4abbf55ea21d8c5"
+      "sha": "a9acd09dadbd826fbb309e17e505f3d3822d32cd"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "c0b2002ab5fcab1215221615a9d7288e84a1cc0a"
+      "sha": "33af0ed754afb0978ad46cc1f69de6bb29cb58c8"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
