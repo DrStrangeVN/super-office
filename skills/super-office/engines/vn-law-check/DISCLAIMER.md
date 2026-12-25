@@ -7,5 +7,6 @@
   - [vbpl.vn](https://vbpl.vn): Cơ sở dữ liệu quốc gia về văn bản pháp luật
 - Người dùng/đóng góp cho repo này tự chịu trách nhiệm khi áp dụng nội dung vào thực tế kinh doanh. Nhóm tạo repo không chịu trách nhiệm cho bất kỳ thiệt hại nào phát sinh từ việc sử dụng sai hoặc dựa vào thông tin lỗi thời trong repo.
 - Mọi phát hiện "vi phạm" do AI đưa ra khi dùng bộ rules này chỉ là **gợi ý rà soát ban đầu**, không phải kết luận pháp lý.
+- Giấy phép MIT trong file `LICENSE` áp dụng cho phần mềm và cấu trúc nội dung của repo này. Giấy phép đó không và không thể cấp quyền đối với các văn bản pháp luật Việt Nam được dẫn chiếu, vốn là tài liệu công khai của Nhà nước. (The MIT license covers the software/content structure of this repository. It does not and cannot license the underlying Vietnamese legal texts, which are public government documents.)
 
 Nếu bạn là luật sư hoặc chuyên gia pháp lý và phát hiện sai sót, rất mong được góp ý/PR để cộng đồng cùng cập nhật.
