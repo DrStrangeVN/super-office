@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T11:36:06.637Z",
+  "updatedAt": "2026-12-28T13:54:30.961Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
-      "commitDate": "2026-12-23T07:51:01-05:00",
+      "sha": "1ac9ecb1785281ed310d049b8561e09f8df6888e",
+      "commitDate": "2026-12-28T08:19:49-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -196,7 +196,7 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "168a5cba42d953604ff1c2fd7c6fe6e848e0efcb"
+      "sha": "1576517131461757620d1acec062f25e3cf16d82"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
