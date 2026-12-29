@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T01:32:17.840Z",
+  "updatedAt": "2026-12-29T13:17:40.951Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -106,8 +106,8 @@
       "license": "Apache-2.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "0a437dd50df5e4dd31fed61e217f1cb006cc1e38",
-      "commitDate": "2026-12-26T16:47:59+08:00",
+      "sha": "47dd1fa032077f41f2edc1e138fba265feb18bd9",
+      "commitDate": "2026-12-29T17:09:48+08:00",
       "fileCount": 93
     },
     "oria-excel": {
@@ -146,9 +146,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d6246eaf5087668cffa4756c9efa723a64fe4e96",
-      "commitDate": "2026-12-21T13:08:38+09:00",
-      "fileCount": 56
+      "sha": "57995a7fab3b67df632154fa31133a716317d9ee",
+      "commitDate": "2026-12-29T09:27:19Z",
+      "fileCount": 59
     },
     "vn-docs-nd30": {
       "type": "git",
@@ -202,7 +202,7 @@
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "86b7419b87da389486b81a84f086924f8f9cfea6"
+      "sha": "fe83b8b3fa4049027bd5ebbb44b8c35679f56150"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
@@ -232,7 +232,7 @@
       "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
       "branch": "main",
       "role": "Single-binary Word/Excel/PowerPoint automation engine for AI agents",
-      "sha": "0a437dd50df5e4dd31fed61e217f1cb006cc1e38"
+      "sha": "47dd1fa032077f41f2edc1e138fba265feb18bd9"
     },
     "pptxgenjs": {
       "repo": "https://github.com/gitbrent/PptxGenJS.git",
@@ -256,7 +256,7 @@
       "repo": "https://github.com/slidevjs/slidev.git",
       "branch": "main",
       "role": "Markdown-to-HTML/PDF presentation slides for technical & product demos",
-      "sha": "d6246eaf5087668cffa4756c9efa723a64fe4e96"
+      "sha": "57995a7fab3b67df632154fa31133a716317d9ee"
     },
     "typst": {
       "repo": "https://github.com/typst/typst.git",
