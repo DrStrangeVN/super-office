@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:33:20.811Z",
+  "updatedAt": "2026-12-31T01:32:14.530Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d2e4edd648dd8b58386ffdcb821246eb4de66169",
-      "commitDate": "2026-12-30T02:37:22-05:00",
+      "sha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
+      "commitDate": "2026-12-30T11:17:00-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -196,13 +196,13 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "41d0721fbbfadd206b1a7a0de828b3be6a0ab1b3"
+      "sha": "c8222775a7f34394139b5583abe13a7664f72556"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "0d68dd79ac5c4a05547633ba7d4b1d0ace4ab8b6"
+      "sha": "f3a39b34301c61f9639f00080f24edcf2e1e2415"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
@@ -226,7 +226,7 @@
       "repo": "https://github.com/marp-team/marp-cli.git",
       "branch": "main",
       "role": "Markdown-to-PPTX/PDF minimalist presentation compiler",
-      "sha": "ffc4128626cbc64965fe1cc805717c6d4438c384"
+      "sha": "fc86f53eed9f03b62008e1c40cd65b177133f452"
     },
     "officecli": {
       "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
