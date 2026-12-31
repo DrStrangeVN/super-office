@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T01:32:14.530Z",
+  "updatedAt": "2026-12-31T12:52:15.593Z",
   "engines": {
     "alireza-office-ops": {
       "type": "git",
@@ -8,9 +8,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
-      "commitDate": "2026-12-03T06:15:42+01:00",
-      "fileCount": 304
+      "sha": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+      "commitDate": "2026-12-31T13:17:39+01:00",
+      "fileCount": 314
     },
     "anthropic-office": {
       "type": "git",
@@ -66,8 +66,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
-      "commitDate": "2026-12-30T11:17:00-05:00",
+      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
+      "commitDate": "2026-12-31T03:51:19-05:00",
       "fileCount": 11
     },
     "frontend-slides": {
@@ -196,13 +196,13 @@
       "repo": "https://github.com/docling-project/docling.git",
       "branch": "main",
       "role": "High-accuracy PDF/DOCX/table structure parser for AI workflows",
-      "sha": "c8222775a7f34394139b5583abe13a7664f72556"
+      "sha": "f553e42667cef756b68f532904308d99b5fdce76"
     },
     "docx-js": {
       "repo": "https://github.com/dolanmiu/docx.git",
       "branch": "master",
       "role": "Declarative JS/TS Word (.docx) builder for Node & Web",
-      "sha": "f3a39b34301c61f9639f00080f24edcf2e1e2415"
+      "sha": "fc5c274921f4d227906559637086346755c36263"
     },
     "exceljs": {
       "repo": "https://github.com/exceljs/exceljs.git",
@@ -226,7 +226,7 @@
       "repo": "https://github.com/marp-team/marp-cli.git",
       "branch": "main",
       "role": "Markdown-to-PPTX/PDF minimalist presentation compiler",
-      "sha": "fc86f53eed9f03b62008e1c40cd65b177133f452"
+      "sha": "95a1c51dd69d2c2d58624204cab27e981bd013d3"
     },
     "officecli": {
       "repo": "https://github.com/iOfficeAI/OfficeCLI.git",
